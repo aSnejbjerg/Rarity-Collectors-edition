@@ -1,6 +1,6 @@
 ## Author: Allara
-## Interface: 120100, 120105, 50504, 20506, 11509, 16001
-## X-Min-Interface: 120100, 120105, 50504, 20506, 11509, 16001
+## Interface: 120105, 120107, 50504, 20506, 11509, 16001
+## X-Min-Interface: 120105, 120107, 50504, 20506, 11509, 16001
 ## Title: Rarity: Collector's Edition
 ## Version: (@project-version@)
 ## X-Curse-Project-ID: 1614412
@@ -182,6 +182,7 @@ Core\Detection.lua
 Core\EventHandlers.lua
 Core\GUI.lua
 Core\HolidayEvents.lua
+Core\KillDetection.lua
 Core\Profiling.lua
 Core\Serialization.lua
 Core\Session.lua
