@@ -2,6 +2,8 @@ local L
 L = LibStub("AceLocale-3.0"):NewLocale("Rarity", "enUS", true)
 
 -- L["AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"] = true
+L["Drops from the Abominable Greench during the Feast of Winter Veil."] = true
+L["Winterrrgl's Pine-Powered Candy Cane Contraption"] = true
 L["Wilted Lashling Bud"] = true
 L["Spawn of Grubthor"] = true
 L["Shaking Egg"] = true
