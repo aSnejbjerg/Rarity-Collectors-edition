@@ -1,8 +1,5 @@
 ## What's Changed
-* Forever pet additions by @Roguinaa in https://github.com/aSnejbjerg/Rarity-Collectors-edition/pull/186
-* Added Oozing Bag + updated UIMAPIDs for Forever by @Roguinaa in https://github.com/aSnejbjerg/Rarity-Collectors-edition/pull/183
-* Winter Veil mount addition - STC by @Roguinaa in https://github.com/aSnejbjerg/Rarity-Collectors-edition/pull/180
-* Added correct NPC id for Green Wing Macaw in Forever by @Roguinaa in https://github.com/aSnejbjerg/Rarity-Collectors-edition/pull/177
+* Missing locale added for Oozing Bag by @Roguinaa in https://github.com/aSnejbjerg/Rarity-Collectors-edition/pull/190
 
 
-**Full Changelog**: https://github.com/aSnejbjerg/Rarity-Collectors-edition/compare/v0.4.0...v0.4.1
+**Full Changelog**: https://github.com/aSnejbjerg/Rarity-Collectors-edition/compare/v0.4.1...v0.4.2
