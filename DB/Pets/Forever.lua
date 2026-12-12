@@ -243,6 +243,7 @@ local foreverPets = {
 		method = CONSTANTS.DETECTION_METHODS.USE,
 		name = L["Wilted Lashling Bud"],
 		spellId = 1250016,
+		season = CONSTANTS.SEASONS.FALL,
 		itemId = 249898,
 		items = { 249900 },
 		chance = 20,

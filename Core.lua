@@ -121,6 +121,7 @@ local DebugCache = Rarity.Utils.DebugCache
 local GetRealDropPercentage = Rarity.Statistics.GetRealDropPercentage
 local FormatTime = Rarity.Utils.PrettyPrint.FormatTime
 local GetDate = Rarity.Utils.Time.GetDate
+local IsSeasonActive = Rarity.Utils.Time.IsSeasonActive
 
 do
 	-- Set up the debug cache (TODO: Move to initialisation routine after the refactoring is complete)
@@ -706,6 +707,11 @@ function R:IsAttemptAllowed(item)
 	-- No item supplied; assume it's okay
 	if item == nil then
 		return true
+	end
+
+	if item.season and not IsSeasonActive(item.season) then
+		Rarity:Debug(format("Attempts for %s did not count as it's not %s", item.name, item.season))
+		return false
 	end
 
 	-- Check disabled classes
