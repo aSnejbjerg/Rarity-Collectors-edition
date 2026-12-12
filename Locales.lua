@@ -2,6 +2,14 @@ local L
 L = LibStub("AceLocale-3.0"):NewLocale("Rarity", "enUS", true)
 
 -- L["AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"] = true
+L["Oozing Bag"] = true
+L["Drops from the Abominable Greench during the Feast of Winter Veil."] = true
+L["Winterrrgl's Pine-Powered Candy Cane Contraption"] = true
+L["Wilted Lashling Bud"] = true
+L["Spawn of Grubthor"] = true
+L["Shaking Egg"] = true
+L["Cat Carrier (Corrupted Kitten)"] = true
+L["Tiny Azure Whelpling"] = true
 L["Reins of the Time-Lost Proto-Drake"] = true
 L["Drop chance is 100%. Tracking both Vyragosa and TLPD kills."] = true
 L["Orb of Deception"] = true
