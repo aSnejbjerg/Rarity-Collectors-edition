@@ -1270,7 +1270,10 @@ function R:ProcessContainerItems()
 											for kkk, vvv in pairs(vv.items) do
 												if vvv == k then
 													local i = vv
-													if self:ShouldCountFirstAttemptDaily(i, k) then
+													if
+														self:IsAttemptAllowed(i)
+														and self:ShouldCountFirstAttemptDaily(i, k)
+													then
 														if i.attempts == nil then
 															i.attempts = 1
 														else

@@ -15,6 +15,7 @@ local C_Covenants = _G.C_Covenants
 local FormatTime = Rarity.Utils.PrettyPrint.FormatTime
 local sort2 = Rarity.Utils.Sorting.sort2
 local GetDate = Rarity.Utils.Time.GetDate
+local IsSeasonActive = Rarity.Utils.Time.IsSeasonActive
 local AuctionDB = Rarity.AuctionDB
 local scanTip = Rarity.GUI.scanTip
 local GetMapNameByID = Rarity.MapInfo.GetMapNameByID
@@ -1085,6 +1086,9 @@ local function addGroup(group, requiresGroup)
 								end
 							end
 						elseif v.holidayEvents and not Rarity.HolidayEvents.IsItemAvailableToday(v) then
+							status = colorize(L["Unavailable"], gray)
+						end
+						if v.season and not IsSeasonActive(v.season) then
 							status = colorize(L["Unavailable"], gray)
 						end
 						if v.pickpocket then
