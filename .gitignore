@@ -4,3 +4,4 @@ Libs/
 *.suo
 *.json
 *.sqlite
+.gamepath
