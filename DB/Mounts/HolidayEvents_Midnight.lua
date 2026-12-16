@@ -27,15 +27,15 @@ local holidayEventMountsMidnight = {
 	["Winterrrgl's Pine-Powered Candy Cane Contraption"] = {
 		cat = CONSTANTS.ITEM_CATEGORIES.HOLIDAY,
 		type = CONSTANTS.ITEM_TYPES.MOUNT,
-		method = CONSTANTS.DETECTION_METHODS.NPC,
+		method = CONSTANTS.DETECTION_METHODS.USE,
 		name = L["Winterrrgl's Pine-Powered Candy Cane Contraption"],
 		spellId = 1321944,
 		itemId = 287092,
-		npcs = { 54499 },
+		items = { 116762 },
 		chance = 100,
-		sourceText = L["Drops from the Abominable Greench during the Feast of Winter Veil."],
 		holidayEvents = CONSTANTS.HolidayEvents["Feast of Winter Veil"],
-		coords = { { m = CONSTANTS.UIMAPIDS.HILLSBRAD_FOOTHILLS } },
+		questId = { 6983, 7043 },
+		coords = { { m = CONSTANTS.UIMAPIDS.HILLSBRAD_FOOTHILLS, x = 43.6, y = 39.6 } },
 	},
 }
 
