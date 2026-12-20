@@ -87,3 +87,5 @@ ignore:
  - README.MD
  - Changes.lua
  - autoformat.sh
+ - deploy-local.bat
+ - .gamepath
