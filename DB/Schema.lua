@@ -28,6 +28,11 @@ function DatabaseSchema:IsValidItem(entry)
 		return false
 	end
 
+	if entry.season ~= nil and not Item:IsValidSeason(entry) then
+		Rarity:Print("Item has an invalid season")
+		return false
+	end
+
 	if Item:IsCollectionItem(entry) and not Item:IsValidCollectionItem(entry) then
 		Rarity:Print("Item is using Collection method, but the collectedItemId is not set correctly")
 		return false

@@ -74,6 +74,7 @@ local Item = {
 		doNotUpdateToHighestStat = false,
 		disableForClass = false,
 		holidayReminder = false,
+		season = false, -- meteorological seaesons for forever items
 		achievementId = false,
 		showTooltipCondition = false,
 		-- These are only set sometimes, via the Options UI. Super inconsistent?
@@ -145,6 +146,10 @@ end
 
 function Item:IsUsingHolidayProperties(entry)
 	return entry.holidayEvents ~= nil or entry.christmasOnly ~= nil
+end
+
+function Item:IsValidSeason(entry)
+	return CONSTANTS.SEASON_MONTHS[entry.season] ~= nil
 end
 
 function Item:IsPet(entry)

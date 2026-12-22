@@ -244,6 +244,23 @@ C.UIMAPIDS = {
 -- Types of items
 C.ITEM_TYPES = { MOUNT = "MOUNT", PET = "PET", ITEM = "ITEM" }
 
+-- Seasons for Forever items like Regurgitated Seed Pod
+-- TODO: actually check if this is the way seasons work, wowhead comments say they received
+-- different item on first of December which would suggest these follow the meteorological path
+C.SEASONS = {
+	SPRING = "SPRING",
+	SUMMER = "SUMMER",
+	FALL = "FALL",
+	WINTER = "WINTER",
+}
+
+C.SEASON_MONTHS = {
+	[C.SEASONS.SPRING] = { 3, 4, 5 },
+	[C.SEASONS.SUMMER] = { 6, 7, 8 },
+	[C.SEASONS.FALL] = { 9, 10, 11 },
+	[C.SEASONS.WINTER] = { 12, 1, 2 },
+}
+
 -- Types of different detection methods
 C.DETECTION_METHODS = {
 	NPC = "NPC",
