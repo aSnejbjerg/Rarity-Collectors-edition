@@ -254,6 +254,42 @@ local function alertWithCopy(msg, textToCopy)
 	StaticPopup_Show("RARITY_OPTIONS_ALERT_WITH_COPY")
 end
 
+-- Read-only summary of the methods listed after the item's primary one
+local function getAlternativeMethodsText(item)
+	local function field(label, value)
+		return colorize(label .. ": ", Rarity.Enum.Colors.Green) .. value
+	end
+
+	local total = (item.attempts or 0) - (item.lastAttempts or 0)
+	local shares = Rarity.Item:SplitAttempts(item, total)
+	local blocks = {}
+
+	for i = 2, #shares do
+		local source = shares[i].source
+		local lines = { field(L["Method of obtaining"], R.string_methods[source.method]) }
+
+		if source.npcs then
+			lines[#lines + 1] = field(L["NPCs"], table.concat(source.npcs, ", "))
+		end
+		if source.zones then
+			local zoneNames = Rarity.MapInfo.GetLocalizedMapNamesForItem(source)
+			lines[#lines + 1] = field(L["Zones"], table.concat(zoneNames, ", "))
+		end
+		if source.items then
+			lines[#lines + 1] = field(L["Items to Use"], table.concat(source.items, ", "))
+		end
+		if source.encounters then
+			lines[#lines + 1] = field(L["Encounters"], table.concat(source.encounters, ", "))
+		end
+
+		lines[#lines + 1] = field(L["Chance"], format(L["1 in %d"], source.chance))
+		lines[#lines + 1] = field(L["Attempts"], format(L["%d of %d"], shares[i].attempts, total))
+		blocks[#blocks + 1] = table.concat(lines, "\n")
+	end
+
+	return table.concat(blocks, "\n\n")
+end
+
 local function allitems()
 	local t = {}
 	for k, v in pairs(R.db.profile.groups.mounts) do
@@ -2631,6 +2667,20 @@ function R:CreateGroup(options, group, isUser, searchFilterKey)
 						end
 					end,
 					disabled = not isUser,
+				},
+				altMethodsHeader = {
+					type = "header",
+					name = L["Alternative method"],
+					order = newOrder(),
+					hidden = item.methods == nil,
+				},
+				altMethods = {
+					type = "description",
+					order = newOrder(),
+					name = function()
+						return getAlternativeMethodsText(item)
+					end,
+					hidden = item.methods == nil,
 				},
 				spacer2 = { type = "header", name = L["Options"], order = newOrder() },
 				enabled = {
