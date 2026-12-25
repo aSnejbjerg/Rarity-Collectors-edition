@@ -4,6 +4,7 @@ local L = LibStub("AceLocale-3.0"):GetLocale("Rarity")
 -- WOW API
 local GetBestMapForUnit = C_Map.GetBestMapForUnit
 local GetInstanceInfo = GetInstanceInfo
+local GetRealZoneText = GetRealZoneText
 
 -- Rarity API
 local Colorize = Rarity.Utils.String.Colorize
@@ -34,17 +35,18 @@ end
 
 function Waypoints:GetWaypointZoneInfo(waypointData)
 	local mapName = GetMapNameByID(waypointData.m)
+	local instanceName = self:GetInstanceNameByID(waypointData.instanceID)
 	local zoneInfo = {
-		zoneText = mapName or "",
+		zoneText = self:FormatWaypointZoneName(mapName, instanceName),
 		inMyZone = false,
 		zoneColor = gray,
 		inMatchingInstance = false,
 	}
 
 	local currentMapID = self:GetCurrentMapID()
-	local instanceID, instanceName = self:GetCurrentInstanceInfo()
+	local instanceID, currentInstanceName = self:GetCurrentInstanceInfo()
 	if waypointData.instanceID ~= nil and waypointData.instanceID == instanceID then
-		zoneInfo.zoneText = instanceName or zoneInfo.zoneText
+		zoneInfo.zoneText = currentInstanceName or instanceName or mapName or ""
 		zoneInfo.inMyZone = true
 		zoneInfo.zoneColor = green
 		zoneInfo.inMatchingInstance = true
@@ -54,6 +56,25 @@ function Waypoints:GetWaypointZoneInfo(waypointData)
 	end
 
 	return zoneInfo
+end
+
+function Waypoints:GetInstanceNameByID(instanceID)
+	if type(instanceID) ~= "number" or GetRealZoneText == nil then
+		return
+	end
+
+	local instanceName = GetRealZoneText(instanceID)
+	if self:IsSecretValue(instanceName) or type(instanceName) ~= "string" or instanceName == "" then
+		return
+	end
+	return instanceName
+end
+
+function Waypoints:FormatWaypointZoneName(zoneName, instanceName)
+	if zoneName and instanceName and zoneName ~= instanceName then
+		return zoneName .. " - " .. instanceName
+	end
+	return instanceName or zoneName or ""
 end
 
 function Waypoints:GetCurrentWaypointForItem(item)
