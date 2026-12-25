@@ -25,7 +25,14 @@ local foreverToys = {
 		itemId = 13379,
 		npcs = { 10558 },
 		chance = 4,
-		coords = { { m = 317, i = true } }, -- No UIMAPID in dungeons. Need to change to Instance ID.
+		coords = {
+			{
+				m = CONSTANTS.UIMAPIDS.FOREVER_EASTERN_PLAGUELANDS,
+				x = 41,
+				y = 18,
+				instanceID = 317,
+			},
+		},
 	},
 	["Orb of Deception"] = {
 		cat = CONSTANTS.ITEM_CATEGORIES.CLASSIC,

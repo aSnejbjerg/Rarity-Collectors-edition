@@ -259,6 +259,9 @@ function Rarity:IsValidWaypoint(waypointData)
 		if not waypointData.m then
 			Rarity:Print("Waypoint data is missing a mapID")
 			return false
+		elseif waypointData.instanceID ~= nil and type(waypointData.instanceID) ~= "number" then
+			Rarity:Print("Waypoint data has an invalid instanceID")
+			return false
 		elseif (waypointData.y and not waypointData.x) or (waypointData.x and not waypointData.y) then
 			Rarity:Print("Waypoint data has incomplete map coordinates")
 			return false

@@ -7,7 +7,6 @@ local CONSTANTS = addonTable.constants
 
 --- WoW API
 local GetItemInfo = _G.C_Item.GetItemInfo
-local GetBestMapForUnit = C_Map.GetBestMapForUnit
 local IsWorldQuestActive = C_TaskQuest.IsActive
 local IsQuestFlaggedCompleted = _G.C_QuestLog.IsQuestFlaggedCompleted
 local C_Covenants = _G.C_Covenants
@@ -38,6 +37,31 @@ local numHolidayReminders = 0
 local showedHolidayReminderOverflow = false
 local renderingTip = false
 local headers = {}
+
+local function hasTomTomWaypointSupport()
+	return TomTom ~= nil and TomTom.AddWaypoint ~= nil
+end
+
+local function hasBlizzardWaypointSupport()
+	return C_Map ~= nil
+		and C_Map.SetUserWaypoint ~= nil
+		and UiMapPoint ~= nil
+		and UiMapPoint.CreateFromCoordinates ~= nil
+		and (C_Map.CanSetUserWaypoint == nil or C_Map.CanSetUserWaypoint())
+end
+
+local function addBlizzardWaypoint(coord)
+	if not hasBlizzardWaypointSupport() then
+		return false
+	end
+
+	local waypoint = UiMapPoint.CreateFromCoordinates(coord.m, coord.x / 100.0, coord.y / 100.0)
+	C_Map.SetUserWaypoint(waypoint)
+	if C_SuperTrack ~= nil and C_SuperTrack.SetSuperTrackedUserWaypoint ~= nil then
+		C_SuperTrack.SetSuperTrackedUserWaypoint(true)
+	end
+	return true
+end
 
 -- Constants
 -- Sort parameters
@@ -177,6 +201,7 @@ local function onClickItem(cell, item)
 		if item.coords ~= nil and type(item.coords) == "table" then
 			local added = 0
 			local instance = 0
+			local useTomTom = hasTomTomWaypointSupport()
 			for _, coord in pairs(item.coords) do
 				local good = false
 				if coord.q ~= nil then
@@ -186,19 +211,13 @@ local function onClickItem(cell, item)
 				else
 					good = true
 				end
-				if
-					good
-					and TomTom ~= nil
-					and TomTom.AddWaypoint ~= nil
-					and coord.m ~= nil
-					and coord.x ~= nil
-					and coord.y ~= nil
-				then
+				local hasWaypointCoordinates = coord.m ~= nil and coord.x ~= nil and coord.y ~= nil
+				if good and hasWaypointCoordinates then
 					local extraName = ""
 					if coord.n ~= nil then
 						extraName = " (" .. coord.n .. ")"
 					end
-					if coord.i ~= true then
+					if useTomTom then
 						TomTom:AddWaypoint(
 							coord.m,
 							coord.x / 100.0,
@@ -206,17 +225,22 @@ local function onClickItem(cell, item)
 							{ title = item.name .. extraName, from = "Rarity" }
 						)
 						added = added + 1
+					elseif added == 0 and addBlizzardWaypoint(coord) then
+						added = 1
 					end
-					if coord.i == true then
-						instance = instance + 1
-					end
-					if TomTom.SetClosestWaypoint ~= nil then
-						TomTom:SetClosestWaypoint()
-					end
+				elseif good and coord.i == true then
+					instance = instance + 1
 				end
 			end
+			if useTomTom and TomTom.SetClosestWaypoint ~= nil and added > 0 then
+				TomTom:SetClosestWaypoint()
+			end
 			if added > 0 then
-				Rarity:Print(format(L["Added %d |4waypoint:waypoints; to TomTom"], added))
+				if useTomTom then
+					Rarity:Print(format(L["Added %d |4waypoint:waypoints; to TomTom"], added))
+				else
+					Rarity:Print(L["Added a waypoint to the world map"])
+				end
 			end
 			if instance > 0 then
 				Rarity:Print(
@@ -451,27 +475,27 @@ local function showSubTooltip(cell, item)
 
 	-- Zone(s)
 	local zoneText = ""
-	local currentZone = GetBestMapForUnit("player")
 	if item.coords ~= nil and type(item.coords) == "table" then
 		local zoneList = {}
+		local zoneOrder = {}
 		for _, zoneValue in pairs(item.coords) do
 			if type(zoneValue) == "table" and zoneValue.m ~= nil then
-				local doThisZone = false
+				local zoneInfo = R.Waypoints:GetWaypointZoneInfo(zoneValue)
+				local existingInfo = zoneList[zoneValue.m]
 				if zoneList[zoneValue.m] == nil then
-					zoneList[zoneValue.m] = true
-					doThisZone = true
-				end
-				if doThisZone then
-					if zoneText ~= "" then
-						zoneText = zoneText .. ", "
-					end
-					if currentZone == zoneValue.m then
-						zoneText = zoneText .. colorize(GetMapNameByID(zoneValue.m) or "", green)
-					else
-						zoneText = zoneText .. colorize(GetMapNameByID(zoneValue.m) or "", gray)
-					end
+					zoneList[zoneValue.m] = zoneInfo
+					zoneOrder[#zoneOrder + 1] = zoneValue.m
+				elseif zoneInfo.inMatchingInstance or (zoneInfo.inMyZone and not existingInfo.inMyZone) then
+					zoneList[zoneValue.m] = zoneInfo
 				end
 			end
+		end
+		for _, mapID in ipairs(zoneOrder) do
+			local zoneInfo = zoneList[mapID]
+			if zoneText ~= "" then
+				zoneText = zoneText .. ", "
+			end
+			zoneText = zoneText .. colorize(zoneInfo.zoneText, zoneInfo.zoneColor)
 		end
 		if zoneText ~= "" then
 			tooltip2AddLine(L["Found in: "] .. zoneText)
@@ -746,13 +770,17 @@ local function showSubTooltip(cell, item)
 					s = s .. format(L["You already defeated %d of them."], totalCoords - numCoords) .. " "
 				end
 			end
-			if TomTom ~= nil and TomTom.AddWaypoint ~= nil then
+			if hasTomTomWaypointSupport() then
 				if numCoords > 0 then
 					if totalCoords > numCoords then
 						s = s .. L["Ctrl-Click to create the remaining TomTom waypoint(s)."]
 					else
 						s = s .. L["Ctrl-Click to create TomTom waypoint(s)."]
 					end
+				end
+			elseif hasBlizzardWaypointSupport() then
+				if numCoords > 0 then
+					s = s .. L["Ctrl-Click to create a waypoint on the world map."]
 				end
 			else
 				s = s .. L["Install TomTom to enable waypoint creation."]
