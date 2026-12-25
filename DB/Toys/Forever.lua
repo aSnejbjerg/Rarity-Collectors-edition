@@ -28,9 +28,9 @@ local foreverToys = {
 		coords = {
 			{
 				m = CONSTANTS.UIMAPIDS.FOREVER_EASTERN_PLAGUELANDS,
-				x = 41,
-				y = 18,
-				instanceID = 317,
+				x = 26,
+				y = 11,
+				instanceID = 329,
 			},
 		},
 	},
