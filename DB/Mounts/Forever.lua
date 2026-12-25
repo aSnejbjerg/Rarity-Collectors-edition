@@ -33,6 +33,7 @@ local foreverMounts = {
 				y = 11,
 				instanceID = 329,
 			},
+		},
 	},
 }
 
