@@ -86,6 +86,29 @@ local midnightToys = {
 		groupSize = 25,
 		equalOdds = true,
 	},
+	-- Test item for tracking several methods; remove before release
+	["Practically Pork"] = {
+		cat = CONSTANTS.ITEM_CATEGORIES.MIDNIGHT,
+		type = CONSTANTS.ITEM_TYPES.ITEM,
+		name = L["Practically Pork"],
+		itemId = 242639,
+		repeatable = true, -- It's a common reagent, so tracking has to continue after it drops
+		methods = {
+			{
+				method = CONSTANTS.DETECTION_METHODS.FISHING,
+				zones = { "2395" },
+				requiresPool = false,
+				chance = 100,
+				coords = { { m = CONSTANTS.UIMAPIDS.EVERSONG_WOODS_MIDNIGHT } },
+			},
+			{
+				method = CONSTANTS.DETECTION_METHODS.NPC,
+				npcs = { 250033 },
+				chance = 300,
+				coords = { { m = CONSTANTS.UIMAPIDS.EVERSONG_WOODS_MIDNIGHT } },
+			},
+		},
+	},
 }
 if CONSTANTS.WOW_INTERFACE_VER < CONSTANTS.PATCH_INTERFACE_VERSIONS.MIDNIGHT.CURSE_OF_ULATEK then
 	Rarity.ItemDB.MergeItems(Rarity.ItemDB.toys, midnightToys)
