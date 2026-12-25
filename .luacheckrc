@@ -1,6 +1,7 @@
 std = "lua51"
 max_line_length = false
 exclude_files = {
+	".git",
 	".luacheckrc",
 	"Changes.lua",
 	"Libs",
@@ -108,12 +109,14 @@ globals = {
 	"CombatText_StandardScroll",
 	"C_Timer",
 	"C_Map",
+	"C_SuperTrack",
 	"C_ChatInfo",
 	"C_Calendar",
 	"C_MythicPlus",
 	"C_AreaPoiInfo",
 	"QuestUtils_IsQuestWorldQuest",
 	"WorldMapFrame",
+	"UiMapPoint",
 	"CooldownFrame_Set",
 	"DEFAULT_CHAT_FRAME",
 	"GameTooltip_Hide",
