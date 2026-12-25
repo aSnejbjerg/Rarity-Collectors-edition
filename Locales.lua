@@ -93,7 +93,6 @@ L["Ominous Dominus"] = true
 L["ToDebugString"] = true
 L["Madcap Redcap"] = true
 L["Mycomancer's Hearthspore"] = true
-L["Practically Pork"] = true
 L["This item drops from the final cache in either Ritual Site, and is required to craft the Void-Corrupted Lynx Mount."] =
 	true
 L["Broken Lynx Leash"] = true
