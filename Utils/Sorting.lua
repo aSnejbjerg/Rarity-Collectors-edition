@@ -80,7 +80,7 @@ local function compareProgress(a, b)
 	local median1 = medianLoots
 	local progress1 = 0
 	if item.attempts or 0 > 0 then
-		progress1 = 100 * (1 - math.pow(1 - dropChance, item.attempts or 0))
+		progress1 = 100 * Rarity.Statistics.GetChanceAfter(item, item.attempts or 0, true)
 	end
 
 	item = b
@@ -89,7 +89,7 @@ local function compareProgress(a, b)
 	local median2 = medianLoots
 	local progress2 = 0
 	if item.attempts or 0 > 0 then
-		progress2 = 100 * (1 - math.pow(1 - dropChance, item.attempts or 0))
+		progress2 = 100 * Rarity.Statistics.GetChanceAfter(item, item.attempts or 0, true)
 	end
 
 	return progress1 > progress2

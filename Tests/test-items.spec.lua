@@ -1247,4 +1247,70 @@ describe("ItemDB", function()
 			expectAllExportsForExpansionGroup(modulePath, LE_EXPANSION_MIDNIGHT, group)
 		end)
 	end)
+
+	describe("Items with several methods", function()
+		local Statistics = loadfile("Core/Statistics.lua")(_G.RARITY_ADDON_NAME, _G.RARITY_ADDON_TABLE)
+		local originalGetAttemptMultiplier = Rarity.GetAttemptMultiplier
+
+		before(function()
+			Rarity.GetAttemptMultiplier = function()
+				return 1
+			end
+		end)
+		after(function()
+			Rarity.GetAttemptMultiplier = originalGetAttemptMultiplier
+		end)
+
+		local function newItem()
+			local group = {}
+			Rarity.ItemDB.MergeItems(group, {
+				test = {
+					methods = {
+						{ method = "FISHING", chance = 10000, zones = { "116" }, requiresPool = true },
+						{ method = "NPC", chance = 200, npcs = { 81171 } },
+					},
+				},
+			})
+			return group.test
+		end
+
+		it("should use the first method as the item's own", function()
+			local item = newItem()
+
+			assertEquals(item.method, "FISHING")
+			assertEquals(item.chance, 10000)
+			assertEquals(Rarity.Item:FindNpcMethod(item, 81171), item.methods[2])
+			assertTrue(Rarity.Item:IsValidMethodList(item))
+		end)
+
+		it("should reject methods that would count one kill twice", function()
+			local item = newItem()
+			item.method = "ZONE"
+			item.zones = { "116" }
+			item.methods[1].method = "ZONE"
+
+			assertFalse(Rarity.Item:IsValidMethodList(item))
+		end)
+
+		it("should combine the odds of the attempts made with each method", function()
+			local item = newItem()
+			Rarity.Item:AddAttempt(item, item)
+			Rarity.Item:AddAttempt(item, item.methods[2])
+
+			assertEquals(item.attempts, 2)
+			local expected = 1 - (1 - 1 / 10000) * (1 - 1 / 200)
+			assertTrue(math.abs(Statistics.GetChanceAfter(item, 2) - expected) < 1e-9)
+		end)
+
+		it("should ignore alternative attempts made before the last drop, except over the item's lifetime", function()
+			local item = newItem()
+			item.attempts = 5
+			item.altAttempts = { NPC = 3 }
+			item.lastAltAttempts = { NPC = 3 }
+
+			assertEquals(Rarity.Item:SplitAttempts(item, 2)[2].attempts, 0)
+			assertEquals(Rarity.Item:SplitAttempts(item, 5, true)[1].attempts, 2)
+			assertEquals(Rarity.Item:SplitAttempts(item, 5, true)[2].attempts, 3)
+		end)
+	end)
 end)

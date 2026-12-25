@@ -155,11 +155,9 @@ local function onClickItem(cell, item)
 		if v.lastAttempts then
 			attempts = attempts - v.lastAttempts
 		end
-		local dropChance = Rarity.Statistics.GetRealDropPercentage(v)
-		local chance = 100 * (1 - math.pow(1 - dropChance, attempts))
-		local medianLoots = Round(math.log(1 - 0.5) / math.log(1 - dropChance))
+		local chance = 100 * Rarity.Statistics.GetChanceAfter(v, attempts)
 		local lucky = L["lucky"]
-		if medianLoots < attempts then
+		if Rarity.Statistics.IsUnlucky(v, attempts) then
 			lucky = L["unlucky"]
 		end
 		local s = format(L["%s: 0/%d attempts so far (%.2f%% - %s)"], itemLink or item.name, attempts, chance, lucky)
@@ -174,10 +172,11 @@ local function onClickItem(cell, item)
 		if not item or type(item) ~= "table" or not item.itemId then
 			return
 		end
-		if item.coords ~= nil and type(item.coords) == "table" then
+		local coords = Rarity.Item:GetCoords(item)
+		if coords ~= nil and type(coords) == "table" then
 			local added = 0
 			local instance = 0
-			for _, coord in pairs(item.coords) do
+			for _, coord in pairs(coords) do
 				local good = false
 				if coord.q ~= nil then
 					if IsQuestFlaggedCompleted(coord.q) == false then
@@ -240,6 +239,16 @@ local function tooltip2AddLine(value)
 	local lineIndex = tooltip2:AddLine()
 	local labelProvider = Rarity.Tooltips:GetLabelProvider()
 	tooltip2:SetCell(lineIndex, 1, value, nil, nil, 2, labelProvider, nil, nil, STATUS_TOOLTIP_MAX_WIDTH)
+end
+
+local function tooltip2AddMethodAttempts(item, attempts, isLifetime)
+	if not item.methods then
+		return
+	end
+
+	for _, share in ipairs(Rarity.Item:SplitAttempts(item, attempts, isLifetime)) do
+		tooltip2AddDoubleLine(colorize("    " .. R.string_methods[share.source.method], gray), share.attempts)
+	end
 end
 
 local function showSubTooltip(cell, item)
@@ -328,7 +337,13 @@ local function showSubTooltip(cell, item)
 				actualMethod = CONSTANTS.DETECTION_METHODS.NPC
 			end
 		end
-		tooltip2AddLine(colorize(R.string_methods[actualMethod], blue))
+		local methodText = R.string_methods[actualMethod]
+		if item.methods then
+			for i = 2, #item.methods do
+				methodText = methodText .. " / " .. R.string_methods[item.methods[i].method]
+			end
+		end
+		tooltip2AddLine(colorize(methodText, blue))
 	end
 	if item.pickpocket then
 		local class, classFileName = Rarity:GetUnitClass("player")
@@ -401,8 +416,8 @@ local function showSubTooltip(cell, item)
 		tooltip2AddLine(Rarity.pet_sources[item.creatureId])
 		hadSource = true
 	end
-	if item.sourceText ~= nil and item.sourceText ~= "" then
-		tooltip2AddLine(item.sourceText)
+	for _, sourceText in ipairs(Rarity.Item:GetSourceTexts(item)) do
+		tooltip2AddLine(sourceText)
 		hadSource = true
 	end
 	if item.worldBossFactionless then
@@ -452,9 +467,10 @@ local function showSubTooltip(cell, item)
 	-- Zone(s)
 	local zoneText = ""
 	local currentZone = GetBestMapForUnit("player")
-	if item.coords ~= nil and type(item.coords) == "table" then
+	local coords = Rarity.Item:GetCoords(item)
+	if coords ~= nil and type(coords) == "table" then
 		local zoneList = {}
-		for _, zoneValue in pairs(item.coords) do
+		for _, zoneValue in pairs(coords) do
 			if type(zoneValue) == "table" and zoneValue.m ~= nil then
 				local doThisZone = false
 				if zoneList[zoneValue.m] == nil then
@@ -520,12 +536,18 @@ local function showSubTooltip(cell, item)
 		if item.obtain then
 			tooltip2AddLine(colorize(item.obtain, white))
 		end
+	elseif item.methods then
+		for _, source in ipairs(Rarity.Item:GetMethods(item)) do
+			local odds = format(L["1 in %d chance"], source.chance or 100)
+			tooltip2AddLine(colorize(R.string_methods[source.method] .. ": " .. odds, white))
+		end
 	else
 		tooltip2AddLine(colorize(format(L["1 in %d chance"], item.chance or 100), white))
 	end
 	local dropChance = Rarity.Statistics.GetRealDropPercentage(item)
 	local medianLoots = Round(math.log(1 - 0.5) / math.log(1 - dropChance))
-	if item.method ~= CONSTANTS.DETECTION_METHODS.COLLECTION then
+	-- A single target number doesn't exist if the methods have different odds
+	if item.method ~= CONSTANTS.DETECTION_METHODS.COLLECTION and not item.methods then
 		tooltip2AddLine(colorize(format(L["Lucky if you obtain in %d or less"], medianLoots), gray))
 	end
 
@@ -545,6 +567,7 @@ local function showSubTooltip(cell, item)
 		tooltip2AddDoubleLine(L["Collected"], attempts)
 	else
 		tooltip2AddDoubleLine(L["Attempts"], attempts)
+		tooltip2AddMethodAttempts(item, attempts)
 	end
 	if
 		item.method == CONSTANTS.DETECTION_METHODS.NPC
@@ -565,7 +588,7 @@ local function showSubTooltip(cell, item)
 			end
 			tooltip2AddDoubleLine(L["Progress"], format("%.2f%%", chance))
 		else
-			local chance = 100 * (1 - math.pow(1 - dropChance, attempts))
+			local chance = 100 * Rarity.Statistics.GetChanceAfter(item, attempts)
 			tooltip2AddDoubleLine(L["Chance so far"], format("%.2f%%", chance))
 		end
 	end
@@ -575,6 +598,7 @@ local function showSubTooltip(cell, item)
 		tooltip2AddLine(colorize(L["Total"], yellow))
 		attempts = (item.attempts or 0)
 		tooltip2AddDoubleLine(L["Attempts"], attempts)
+		tooltip2AddMethodAttempts(item, attempts, true)
 		if
 			item.method == CONSTANTS.DETECTION_METHODS.NPC
 			or item.method == CONSTANTS.DETECTION_METHODS.ZONE
@@ -722,10 +746,10 @@ local function showSubTooltip(cell, item)
 	tooltip2AddLine(colorize(L["Shift-Click to link your progress to chat"], gray))
 
 	-- Waypoint instructions
-	if item.coords ~= nil and type(item.coords) == "table" then
+	if coords ~= nil and type(coords) == "table" then
 		local numCoords = 0
 		local totalCoords = 0
-		for _, coord in pairs(item.coords) do
+		for _, coord in pairs(coords) do
 			if type(coord) == "table" and coord.x ~= nil and coord.y ~= nil and coord.m ~= nil then
 				totalCoords = totalCoords + 1
 				if coord.q ~= nil then
@@ -887,14 +911,12 @@ local function addGroup(group, requiresGroup)
 							attempts = attempts - v.lastAttempts
 						end
 
-						local lucky, chance, dropChance
+						local lucky, chance
 
 						if v.method ~= CONSTANTS.DETECTION_METHODS.COLLECTION then
-							dropChance = Rarity.Statistics.GetRealDropPercentage(v)
-							chance = 100 * (1 - math.pow(1 - dropChance, attempts))
-							local medianLoots = Round(math.log(1 - 0.5) / math.log(1 - dropChance))
+							chance = 100 * Rarity.Statistics.GetChanceAfter(v, attempts)
 							lucky = colorize(L["Lucky"], green)
-							if (tonumber(medianLoots) or 0) < (tonumber(attempts) or 0) then
+							if Rarity.Statistics.IsUnlucky(v, attempts) then
 								lucky = colorize(L["Unlucky"], red)
 							end
 						else

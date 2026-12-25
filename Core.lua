@@ -555,51 +555,57 @@ function R:UpdateInterestingThings()
 							Rarity.items_with_stats[kk] = vv
 						end
 					end
-					if vv.method == NPC and vv.npcs ~= nil and type(vv.npcs) == "table" then
-						for kkk, vvv in pairs(vv.npcs) do
-							npcs[vvv] = vv
-							if Rarity.npcs_to_items[vvv] == nil then
-								Rarity.npcs_to_items[vvv] = {}
+					for _, source in ipairs(Rarity.Item:GetMethods(vv)) do
+						if source.method == NPC and source.npcs ~= nil and type(source.npcs) == "table" then
+							for kkk, vvv in pairs(source.npcs) do
+								npcs[vvv] = vv
+								if Rarity.npcs_to_items[vvv] == nil then
+									Rarity.npcs_to_items[vvv] = {}
+								end
+								table.insert(Rarity.npcs_to_items[vvv], vv)
 							end
-							table.insert(Rarity.npcs_to_items[vvv], vv)
-						end
-					elseif vv.method == ENCOUNTER and vv.encounters ~= nil and type(vv.encounters) == "table" then
-						for kkk, vvv in ipairs(vv.encounters) do
-							Rarity.encounters[vvv] = Rarity.encounters[vvv] or {}
-							table.insert(Rarity.encounters[vvv], vv)
-						end
-					elseif vv.method == ZONE and vv.zones ~= nil and type(vv.zones) == "table" then
-						for kkk, vvv in pairs(vv.zones) do
-							if lbz[vvv] then
-								Rarity.zones[lbz[vvv]] = vv
+						elseif
+							source.method == ENCOUNTER
+							and source.encounters ~= nil
+							and type(source.encounters) == "table"
+						then
+							for kkk, vvv in ipairs(source.encounters) do
+								Rarity.encounters[vvv] = Rarity.encounters[vvv] or {}
+								table.insert(Rarity.encounters[vvv], vv)
 							end
-							if lbsz[vvv] then
-								Rarity.zones[lbsz[vvv]] = vv
+						elseif source.method == ZONE and source.zones ~= nil and type(source.zones) == "table" then
+							for kkk, vvv in pairs(source.zones) do
+								if lbz[vvv] then
+									Rarity.zones[lbz[vvv]] = vv
+								end
+								if lbsz[vvv] then
+									Rarity.zones[lbsz[vvv]] = vv
+								end
+								Rarity.zones[vvv] = vv
 							end
-							Rarity.zones[vvv] = vv
-						end
-					elseif vv.method == USE and vv.items ~= nil and type(vv.items) == "table" then
-						for kkk, vvv in pairs(vv.items) do
-							Rarity.used[vvv] = vv
-							if Rarity.items_to_items[vvv] == nil then
-								Rarity.items_to_items[vvv] = {}
+						elseif source.method == USE and source.items ~= nil and type(source.items) == "table" then
+							for kkk, vvv in pairs(source.items) do
+								Rarity.used[vvv] = vv
+								if Rarity.items_to_items[vvv] == nil then
+									Rarity.items_to_items[vvv] = {}
+								end
+								table.insert(Rarity.items_to_items[vvv], vv)
 							end
-							table.insert(Rarity.items_to_items[vvv], vv)
-						end
-					elseif vv.method == FISHING and vv.zones ~= nil and type(vv.zones) == "table" then
-						for kkk, vvv in pairs(vv.zones) do
-							if lbz[vvv] then
-								Rarity.fishzones[lbz[vvv]] = vv
+						elseif source.method == FISHING and source.zones ~= nil and type(source.zones) == "table" then
+							for kkk, vvv in pairs(source.zones) do
+								if lbz[vvv] then
+									Rarity.fishzones[lbz[vvv]] = vv
+								end
+								if lbsz[vvv] then
+									Rarity.fishzones[lbsz[vvv]] = vv
+								end
+								Rarity.fishzones[vvv] = vv
 							end
-							if lbsz[vvv] then
-								Rarity.fishzones[lbsz[vvv]] = vv
+						elseif source.method == ARCH and vv.itemId ~= nil then
+							local itemName = GetItemInfo(vv.itemId)
+							if itemName then
+								Rarity.architems[itemName] = vv
 							end
-							Rarity.fishzones[vvv] = vv
-						end
-					elseif vv.method == ARCH and vv.itemId ~= nil then
-						local itemName = GetItemInfo(vv.itemId)
-						if itemName then
-							Rarity.architems[itemName] = vv
 						end
 					end
 					if vv.itemId ~= nil and vv.method ~= COLLECTION then
@@ -800,22 +806,19 @@ function R:AddNpcAttempts(npcid, requiresPickpocket)
 	end
 
 	for k, v in pairs(Rarity.npcs_to_items[npcid]) do
-		if v.enabled ~= false and (v.method == NPC or v.method == ZONE) then
+		local source = Rarity.Item:FindNpcMethod(v, npcid)
+		if v.enabled ~= false and source then
 			if self:IsAttemptAllowed(v) then
 				-- Don't increment attempts if this NPC also has a statistic defined. This would result in two attempts counting instead of one.
-				if not v.statisticId or type(v.statisticId) ~= "table" or #v.statisticId <= 0 then
+				if not source.statisticId or type(source.statisticId) ~= "table" or #source.statisticId <= 0 then
 					-- Don't increment attempts for unique items if you already have the item in your bags
 					if not (v.unique == true and (Rarity.bagitems[v.itemId] or 0) > 0) then
 						-- Don't increment attempts for non-pickpocketed items if this item isn't being pickpocketed
 						if
-							(requiresPickpocket and v.pickpocket)
-							or (requiresPickpocket == false and not v.pickpocket)
+							(requiresPickpocket and source.pickpocket)
+							or (requiresPickpocket == false and not source.pickpocket)
 						then
-							if v.attempts == nil then
-								v.attempts = 1
-							else
-								v.attempts = v.attempts + 1
-							end
+							Rarity.Item:AddAttempt(v, source)
 							self:OutputAttempts(v)
 						end
 					end
@@ -895,8 +898,9 @@ function R:CheckNpcInterest(guid, zone, subzone, zone_t, subzone_t, curSpell, re
 				if type(vv) == "table" then
 					if vv.enabled ~= false then
 						local found = false
-						if vv.method == ZONE and vv.zones ~= nil and type(vv.zones) == "table" then
-							for kkk, vvv in pairs(vv.zones) do
+						local source = Rarity.Item:FindMethod(vv, ZONE)
+						if source and source.zones ~= nil and type(source.zones) == "table" then
+							for kkk, vvv in pairs(source.zones) do
 								if tonumber(vvv) ~= nil and tonumber(vvv) == GetBestMapForUnit("player") then
 									found = true
 								end
@@ -917,11 +921,7 @@ function R:CheckNpcInterest(guid, zone, subzone, zone_t, subzone_t, curSpell, re
 						end
 						if found then
 							if self:IsAttemptAllowed(vv) then
-								if vv.attempts == nil then
-									vv.attempts = 1
-								else
-									vv.attempts = vv.attempts + 1
-								end
+								Rarity.Item:AddAttempt(vv, source)
 								self:OutputAttempts(vv)
 							end
 						end

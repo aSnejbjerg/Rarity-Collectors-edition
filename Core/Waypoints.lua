@@ -73,13 +73,14 @@ end
 function Waypoints:HasItemWaypoints(item)
 	-- Is valid waypoint entry
 	-- TBD: Use DB schema validation logic for this? No need to reinvent the wheel
-	local hasWaypointsEntry = (item.coords ~= nil and type(item.coords) == "table")
+	local coords = Rarity.Item:GetCoords(item)
+	local hasWaypointsEntry = (coords ~= nil and type(coords) == "table")
 	if not hasWaypointsEntry then
 		return false
 	end
 
 	-- Has at least one assigned map ID
-	for waypointID, waypointData in pairs(item.coords) do
+	for waypointID, waypointData in pairs(coords) do
 		if type(waypointData) == "table" and waypointData.m ~= nil then
 			return true
 		end
@@ -93,7 +94,7 @@ function Waypoints:GetFirstMapForItem(item)
 		return
 	end
 
-	for waypointID, waypointData in pairs(item.coords) do
+	for waypointID, waypointData in pairs(Rarity.Item:GetCoords(item)) do
 		local mapID = waypointData.m
 		if mapID then -- Skip those that don't have a mapID (not sure if that actually exists?)
 			return mapID
@@ -107,7 +108,7 @@ function Waypoints:GetMapsForItem(item)
 	end
 
 	local waypointMapIDs = {}
-	for waypointID, waypointData in pairs(item.coords) do
+	for waypointID, waypointData in pairs(Rarity.Item:GetCoords(item)) do
 		local mapID = waypointData.m
 		if mapID then
 			waypointMapIDs[mapID] = true

@@ -95,7 +95,7 @@ function GUI:UpdateText()
 	end
 
 	self.Profiling:StartTimer("GUI.UpdateText")
-	local attempts, dropChance, chance
+	local attempts, chance
 
 	local trackedItem = Rarity.Tracking:GetTrackedItem(1)
 	if not trackedItem or (trackedItem and not trackedItem.itemId) then
@@ -150,8 +150,7 @@ function GUI:UpdateText()
 			chance = chance * 100
 			dataobj.text = format(L["%d collected - %.2f%%"], attempts, chance)
 		else
-			dropChance = Rarity.Statistics.GetRealDropPercentage(trackedItem)
-			chance = 100 * (1 - math.pow(1 - dropChance, attempts))
+			chance = 100 * Rarity.Statistics.GetChanceAfter(trackedItem, attempts)
 			if self.db.profile.feedText == CONSTANTS.LDB_TEXT_STYLES.FEED_MINIMAL then
 				if attempts == 1 then
 					dataobj.text = format(L["%d attempt"], attempts)
@@ -248,8 +247,7 @@ function GUI:UpdateText()
 				end
 				chance = chance * 100
 			else
-				dropChance = Rarity.Statistics.GetRealDropPercentage(trackedItem2)
-				chance = 100 * (1 - math.pow(1 - dropChance, attempts))
+				chance = 100 * Rarity.Statistics.GetChanceAfter(trackedItem2, attempts)
 			end
 		end
 		if not chance then

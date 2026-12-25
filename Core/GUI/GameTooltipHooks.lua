@@ -27,6 +27,11 @@ local yellow = Rarity.Enum.Colors.Yellow
 local gray = Rarity.Enum.Colors.Gray
 local white = Rarity.Enum.Colors.White
 
+-- Attempts and odds of an alternative method, for tooltips of the things only that method involves
+local function getAlternativeProgress(item, source)
+	return item.altAttempts and item.altAttempts[source.method] or 0, source.chance
+end
+
 -- Game Tooltip hijacking stuff
 local function onTooltipSetUnit(tooltip, data)
 	if tooltip ~= _G.GameTooltip then
@@ -116,8 +121,13 @@ local function onTooltipSetUnit(tooltip, data)
 								blankAdded = true
 								GameTooltip:AddLine(" ")
 							end
+							local attempts, chance = v.attempts or 0, v.chance or 0
+							local source = Rarity.Item:FindNpcMethod(v, npcid)
+							if source and source ~= v then
+								attempts, chance = getAlternativeProgress(v, source)
+							end
 							local attemptText = " "
-								.. colorize(format(L["(%d/%d attempts)"], v.attempts or 0, v.chance or 0), white)
+								.. colorize(format(L["(%d/%d attempts)"], attempts, chance), white)
 							if v.method == CONSTANTS.DETECTION_METHODS.COLLECTION then
 								attemptText = " "
 									.. colorize(format(L["(%d/%d collected)"], v.attempts or 0, v.chance or 0), white)
@@ -282,12 +292,9 @@ local function onTooltipSetUnit(tooltip, data)
 				for kk, vv in pairs(v) do
 					if type(vv) == "table" then
 						local found = false
-						if
-							vv.method == CONSTANTS.DETECTION_METHODS.ZONE
-							and vv.zones ~= nil
-							and type(vv.zones) == "table"
-						then
-							for kkk, vvv in pairs(vv.zones) do
+						local source = Rarity.Item:FindMethod(vv, CONSTANTS.DETECTION_METHODS.ZONE)
+						if source and source.zones ~= nil and type(source.zones) == "table" then
+							for kkk, vvv in pairs(source.zones) do
 								if tonumber(vvv) ~= nil and tonumber(vvv) == GetBestMapForUnit("player") then
 									found = true
 								end
@@ -321,12 +328,13 @@ local function onTooltipSetUnit(tooltip, data)
 											blankAdded = true
 											GameTooltip:AddLine(" ")
 										end
+										local attempts = vv.attempts or 0
 										local chance = select(2, Rarity.Statistics.GetRealDropPercentage(vv))
+										if source ~= vv then
+											attempts, chance = getAlternativeProgress(vv, source)
+										end
 										local attemptText = " "
-											.. colorize(
-												format(L["(%d/%d attempts)"], vv.attempts or 0, chance or 0),
-												white
-											)
+											.. colorize(format(L["(%d/%d attempts)"], attempts, chance or 0), white)
 										if vv.method == CONSTANTS.DETECTION_METHODS.COLLECTION then
 											attemptText = " "
 												.. colorize(
@@ -501,8 +509,14 @@ function Rarity.TooltipProcessItemInfo(tooltip, item)
 	local itemName, itemLink = GetItemInfo(item.itemId)
 	local itemText = (itemLink or itemName or item.name) or ""
 
+	local attempts = item.attempts or 0
 	local chance = select(2, Rarity.Statistics.GetRealDropPercentage(item))
-	local attemptText = " " .. colorize(format(L["(%d/%d attempts)"], item.attempts or 0, chance or 0), white)
+	-- This tooltip is for containers, so an alternative method of using one has its own progress
+	local source = Rarity.Item:FindMethod(item, CONSTANTS.DETECTION_METHODS.USE)
+	if source and source ~= item then
+		attempts, chance = getAlternativeProgress(item, source)
+	end
+	local attemptText = " " .. colorize(format(L["(%d/%d attempts)"], attempts, chance or 0), white)
 	if item.method == CONSTANTS.DETECTION_METHODS.COLLECTION then
 		attemptText = " " .. colorize(format(L["(%d/%d collected)"], item.attempts or 0, item.chance or 0), white)
 	end

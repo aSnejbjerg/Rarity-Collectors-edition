@@ -2012,8 +2012,8 @@ function R:CreateGroup(options, group, isUser, searchFilterKey)
 				sourceExtra = {
 					type = "description",
 					order = newOrder(),
-					name = item.sourceText or "",
-					hidden = item.sourceText == nil or item.sourceText == "",
+					name = table.concat(Rarity.Item:GetSourceTexts(item), "\n\n"),
+					hidden = #Rarity.Item:GetSourceTexts(item) == 0,
 				},
 				currentAttemptsDesc = {
 					type = "description",
@@ -2735,6 +2735,9 @@ function R:CreateGroup(options, group, isUser, searchFilterKey)
 							else
 								item.attempts = n
 								item.lastAttempts = 0
+								-- A manually entered number counts towards the primary method
+								item.altAttempts = nil
+								item.lastAltAttempts = nil
 							end
 						end
 						self:Update("OPTIONS")

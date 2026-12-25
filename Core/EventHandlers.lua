@@ -360,11 +360,7 @@ function R:OnEncounterEnd(event, encounterID, encounterName, difficultyID, raidS
 		R:Debug("Found item of interest for this encounter: " .. tostring(item.name))
 		-- TODO DRY
 		if item and type(item) == "table" and item.enabled ~= false and R:IsAttemptAllowed(item) then -- Add one attempt for this item
-			if item.attempts == nil then
-				item.attempts = 1
-			else
-				item.attempts = item.attempts + 1
-			end
+			Rarity.Item:AddAttempt(item, Rarity.Item:FindMethod(item, CONSTANTS.DETECTION_METHODS.ENCOUNTER))
 			R:OutputAttempts(item)
 		end
 	end
@@ -1017,6 +1013,12 @@ function R:OnItemFound(itemId, item, suppressAlert)
 	end
 	item.realAttempts = item.attempts - item.lastAttempts
 	item.lastAttempts = item.attempts
+	if item.altAttempts then
+		item.lastAltAttempts = {}
+		for method, count in pairs(item.altAttempts) do
+			item.lastAltAttempts[method] = count
+		end
+	end
 	item.enabled = false
 	item.found = true
 	item.totalFinds = (item.totalFinds or 0) + 1
@@ -1257,25 +1259,18 @@ function R:ProcessContainerItems()
 						for kk, vv in pairs(_v) do
 							if type(vv) == "table" then
 								if vv.enabled ~= false then
-									if
-										vv.method == CONSTANTS.DETECTION_METHODS.USE
-										and vv.items ~= nil
-										and type(vv.items) == "table"
-									then
+									local source = Rarity.Item:FindMethod(vv, CONSTANTS.DETECTION_METHODS.USE)
+									if source and source.items ~= nil and type(source.items) == "table" then
 										local isHordePlayer = R.Caching:IsHorde()
 										local canPlayerObtainFactionSpecificItem = not (
 												vv.requiresHorde and not isHordePlayer
 											) or (vv.requiresAlliance and isHordePlayer)
 										if canPlayerObtainFactionSpecificItem then
-											for kkk, vvv in pairs(vv.items) do
+											for kkk, vvv in pairs(source.items) do
 												if vvv == k then
 													local i = vv
 													if self:ShouldCountFirstAttemptDaily(i, k) then
-														if i.attempts == nil then
-															i.attempts = 1
-														else
-															i.attempts = i.attempts + 1
-														end
+														Rarity.Item:AddAttempt(i, source)
 														self:OutputAttempts(i)
 													end
 												end
@@ -2145,12 +2140,10 @@ function R:OnLootReady(event, ...)
 							if type(vv) == "table" then
 								if vv.enabled ~= false then
 									local found = false
-									if
-										vv.method == CONSTANTS.DETECTION_METHODS.FISHING
-										and vv.zones ~= nil
-										and type(vv.zones) == "table"
-									then
-										for kkk, vvv in pairs(vv.zones) do
+									local source =
+										Rarity.Item:FindMethod(vv, CONSTANTS.DETECTION_METHODS.FISHING)
+									if source and source.zones ~= nil and type(source.zones) == "table" then
+										for kkk, vvv in pairs(source.zones) do
 											if
 												vvv == tostring(GetBestMapForUnit("player"))
 												or vvv == zone
@@ -2163,7 +2156,10 @@ function R:OnLootReady(event, ...)
 												or vvv == subzone
 												or vvv == lbsz[subzone_t]
 											then
-												if (vv.requiresPool and Rarity.isPool) or not vv.requiresPool then
+												if
+													(source.requiresPool and Rarity.isPool)
+													or not source.requiresPool
+												then
 													Rarity:Debug(
 														"Found interesting item for this zone: " .. tostring(vv.name)
 													)
@@ -2188,11 +2184,7 @@ function R:OnLootReady(event, ...)
 
 									if found then
 										if self:IsAttemptAllowed(vv) then
-											if vv.attempts == nil then
-												vv.attempts = 1
-											else
-												vv.attempts = vv.attempts + 1
-											end
+											Rarity.Item:AddAttempt(vv, source)
 											self:OutputAttempts(vv)
 										end
 									end

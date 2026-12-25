@@ -68,6 +68,11 @@ function DatabaseSchema:IsValidItem(entry)
 		return false
 	end
 
+	if entry.methods and not Item:IsValidMethodList(entry) then
+		Rarity:Print("Found item with several methods, but the list of methods is invalid")
+		return false
+	end
+
 	if Item:HasWaypointData(entry) and not Item:HasValidWaypoints(entry) then
 		Rarity:Print("Waypoint data is inconsistent")
 		return false

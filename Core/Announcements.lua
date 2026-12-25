@@ -35,8 +35,7 @@ function Announcements:AnnounceAttemptForItem(item)
 			end
 			chance = chance * 100
 		else
-			local dropChance = Rarity.Statistics.GetRealDropPercentage(item)
-			chance = 100 * (1 - math.pow(1 - dropChance, attempts))
+			chance = 100 * Rarity.Statistics.GetChanceAfter(item, attempts)
 		end
 
 		if total <= attempts then

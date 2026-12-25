@@ -27,5 +27,32 @@ function Statistics.GetRealDropPercentage(item) -- TODO
 	return realDropChance, fractionalDropChance
 end
 
+--- Chance of having obtained the item by now, combining the drop rates of all methods used
+-- @param item The itemDB entry
+-- @param attempts The number of attempts to consider
+-- @param isLifetime Whether that number includes attempts from before the last drop
+-- @return The chance, as a fraction between 0 and 1
+function Statistics.GetChanceAfter(item, attempts, isLifetime)
+	if not item.methods then
+		return 1 - math.pow(1 - Statistics.GetRealDropPercentage(item), attempts)
+	end
+
+	local missChance = 1
+	for _, share in ipairs(Rarity.Item:SplitAttempts(item, attempts, isLifetime)) do
+		missChance = missChance * math.pow(1 - Statistics.GetRealDropPercentage(share.source), share.attempts)
+	end
+	return 1 - missChance
+end
+
+--- Whether the item should have dropped by now (more often than not)
+function Statistics.IsUnlucky(item, attempts)
+	if item.methods then
+		return Statistics.GetChanceAfter(item, attempts) > 0.5
+	end
+
+	local medianLoots = Round(math.log(1 - 0.5) / math.log(1 - Statistics.GetRealDropPercentage(item)))
+	return medianLoots < attempts
+end
+
 Rarity.Statistics = Statistics
 return Statistics
