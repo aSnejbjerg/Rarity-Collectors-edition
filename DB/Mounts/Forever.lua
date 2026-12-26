@@ -24,8 +24,6 @@ local foreverMounts = {
 		tooltipNpcs = { 45412 },
 		chance = 100,
 		statisticId = { 1097 },
-		bonusSatchel = true,
-		blackMarket = true,
 		coords = { { m = 317, x = 38.6, y = 20, i = true } },
 	},
 }
