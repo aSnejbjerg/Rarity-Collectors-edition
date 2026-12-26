@@ -77,6 +77,22 @@ local foreverToys = {
 			{ m = 1423 }, -- EP
 		},
 	},
+	["Scarlet Hearthstone"] = {
+		cat = CONSTANTS.ITEM_CATEGORIES.FOREVER,
+		type = CONSTANTS.ITEM_TYPES.ITEM,
+		isToy = true,
+		method = CONSTANTS.DETECTION_METHODS.NPC,
+		name = L["Scarlet Hearthstone"],
+		itemId = 284164,
+		npcs = { 10828 },
+		chance = 10,
+		repeatable = false,
+		coords = {
+			{ m = CONSTANTS.UIMAPIDS.FOREVER_EASTERN_PLAGUELANDS, x = 72, y = 71 },
+			{ m = CONSTANTS.UIMAPIDS.FOREVER_EASTERN_PLAGUELANDS, x = 76, y = 72 },
+		},
+		sourceText = L["Drops from High General Abbendis in Eastern Plaguelands."],
+	},
 }
 
 Rarity.ItemDB.MergeItems(Rarity.ItemDB.toys, foreverToys)

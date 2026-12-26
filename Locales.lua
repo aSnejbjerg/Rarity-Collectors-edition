@@ -22,6 +22,8 @@ L["Truesilver Shafted Arrow"] = true
 L["Available once an hour from Gifts/Pledges by interacting with city guards wearing either perfume or cologne and handing them a Love Token."] =
 	true
 L["Can drop from any Lvl 58+ Enemy. Cannot be tracked by Rarity inside instances."] = true
+L["Scarlet Hearthstone"] = true
+L["Drops from High General Abbendis in Eastern Plaguelands."] = true
 L["Cat Carrier (Siamese)"] = true
 L["Libram of the Matriarch"] = true
 L["Shadeweaver's Hearthstone"] = true
