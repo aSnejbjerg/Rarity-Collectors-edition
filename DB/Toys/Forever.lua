@@ -87,7 +87,10 @@ local foreverToys = {
 		npcs = { 10828 },
 		chance = 10,
 		repeatable = false,
-		coords = { { m = CONSTANTS.UIMAPIDS.FOREVER_EASTERN_PLAGUELANDS, x = 71, y = 72 } },
+		coords = {
+			{ m = CONSTANTS.UIMAPIDS.FOREVER_EASTERN_PLAGUELANDS, x = 72, y = 71 },
+			{ m = CONSTANTS.UIMAPIDS.FOREVER_EASTERN_PLAGUELANDS, x = 76, y = 72 },
+		},
 		sourceText = L["Drops from High General Abbendis in Eastern Plaguelands."],
 	},
 }
