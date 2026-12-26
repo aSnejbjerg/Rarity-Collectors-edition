@@ -78,7 +78,7 @@ local foreverToys = {
 		},
 	},
 	["Scarlet Hearthstone"] = {
-		cat = CONSTANTS.ITEM_CATEGORIES.CLASSIC,
+		cat = CONSTANTS.ITEM_CATEGORIES.FOREVER,
 		type = CONSTANTS.ITEM_TYPES.ITEM,
 		isToy = true,
 		method = CONSTANTS.DETECTION_METHODS.NPC,
