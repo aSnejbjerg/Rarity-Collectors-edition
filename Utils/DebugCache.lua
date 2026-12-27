@@ -32,9 +32,11 @@ function DC:Reset()
 end
 
 -- Clears the debug stack, deleting all messages
-function DC:Clear()
+function DC:Clear(silent)
 	self.messages = {}
-	self.print("Cleared all cached debug messages")
+	if not silent then
+		self.print("Cleared all cached debug messages")
+	end
 end
 
 -- Prints number of cached debug messages to the output sink

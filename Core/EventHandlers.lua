@@ -78,6 +78,10 @@ function EventHandlers:Register()
 	self:RegisterEvent("UNIT_SPELLCAST_STOP", "OnSpellcastStopped") -- Fishing detection
 	self:RegisterEvent("UNIT_SPELLCAST_FAILED", "OnSpellcastFailed") -- Fishing detection
 	self:RegisterEvent("UNIT_SPELLCAST_INTERRUPTED", "OnSpellcastFailed") -- Fishing detection
+	self:RegisterEvent("PLAYER_TARGET_CHANGED", "OnInteractionTargetChanged")
+	self:RegisterEvent("LOOT_OPENED", "OnInteractionLootEvent")
+	self:RegisterEvent("LOOT_SLOT_CLEARED", "OnInteractionLootEvent")
+	self:RegisterEvent("CHAT_MSG_LOOT", "OnInteractionDebugEvent")
 	self:RegisterEvent("LOOT_CLOSED", "OnLootFrameClosed") -- Fishing detection
 	self:RegisterEvent("PLAYER_LOGOUT", "OnEvent")
 	self:RegisterEvent("TRADE_SKILL_SHOW", "OnEvent")
@@ -181,6 +185,8 @@ local function IsPlayerInHorrificVision()
 end
 
 function R:OnSpellcastSucceeded(event, unitID, castGUID, spellID)
+	Rarity.InteractionDebug:LogSpellEvent(event, unitID, castGUID, spellID)
+
 	if unitID ~= "player" then
 		return
 	end
@@ -863,6 +869,8 @@ end
 -------------------------------------------------------------------------------------
 
 function R:OnMouseOver(event)
+	Rarity.InteractionDebug:LogInteractionSnapshot(event)
+
 	local guid = Rarity:GetUnitGUID("mouseover")
 	if not guid then
 		return
@@ -925,6 +933,14 @@ function R:OnChatCommand(input)
 		end
 	elseif strlower(input) == "dump" then
 		self.ScrollingDebugMessageFrame:Toggle()
+	elseif strlower(input) == "int-d" then
+		local enabled = self.InteractionDebug:Toggle()
+		if enabled then
+			self:Print("Temp debug started")
+		else
+			self:Print("Temp debug stopped")
+			self.ScrollingDebugMessageFrame:Show()
+		end
 	elseif strlower(input) == "validate" then -- Verify the ItemDB
 		self.Validation:ValidateItemDB()
 	elseif strlower(input) == "mapinfo" then
@@ -1054,6 +1070,8 @@ local FISHING_DELAY = 22
 function R:OnSpellcastSent(event, unit, castGUID, spellID)
 	-- Note: Previously used UNIT_SPELLCAST_SENT (removed in 12.0.0), now uses UNIT_SPELLCAST_START
 	-- UNIT_SPELLCAST_START signature: (unit, castGUID, spellID) - no "target" argument
+	Rarity.InteractionDebug:LogSpellEvent(event, unit, castGUID, spellID)
+
 	if unit ~= "player" then
 		return
 	end
@@ -1099,6 +1117,7 @@ function R:OnFishingEnded()
 end
 
 function R:OnLootFrameClosed(event)
+	Rarity.InteractionDebug:LogLootEvent(event)
 	Rarity.previousSpell, Rarity.currentSpell = nil, nil
 	Rarity.foundTarget = false
 	self:ScheduleTimer(function()
@@ -1116,6 +1135,8 @@ local function stripColorCode(input)
 end
 
 function R:OnCursorChanged(event)
+	Rarity.InteractionDebug:LogInteractionSnapshot(event)
+
 	if Rarity.foundTarget then
 		return
 	end
@@ -1172,7 +1193,9 @@ function R:GetWorldTarget()
 	self.Profiling:EndTimer("EventHandlers.GetWorldTarget")
 end
 
-function R:OnSpellcastStopped(event, unit)
+function R:OnSpellcastStopped(event, unit, castGUID, spellID)
+	Rarity.InteractionDebug:LogSpellEvent(event, unit, castGUID, spellID)
+
 	if unit ~= "player" then
 		return
 	end
@@ -1186,7 +1209,9 @@ function R:OnSpellcastStopped(event, unit)
 	self.Profiling:EndTimer("EventHandlers.OnSpellcastStopped")
 end
 
-function R:OnSpellcastFailed(event, unit)
+function R:OnSpellcastFailed(event, unit, castGUID, spellID)
+	Rarity.InteractionDebug:LogSpellEvent(event, unit, castGUID, spellID)
+
 	if unit ~= "player" then
 		return
 	end
@@ -1485,6 +1510,8 @@ end
 -- You opened a loot window on a corpse or fishing node
 -------------------------------------------------------------------------------------
 function R:OnLootReady(event, ...)
+	Rarity.InteractionDebug:LogLootEvent(event, ...)
+
 	do
 		local targetGUID = Rarity:GetUnitGUID("target") or "N/A"
 		self:Debug("LOOT_READY with target: " .. targetGUID)
@@ -2415,6 +2442,8 @@ function Rarity:OnDreamseedCacheOpened()
 end
 
 function R:OnPlayerInteractionFrameShow(event, playerInteractionTypeID)
+	Rarity.InteractionDebug:LogInteractionSnapshot(event, playerInteractionTypeID)
+
 	if playerInteractionTypeID == Enum.PlayerInteractionType.Banker then
 		Rarity.isBankOpen = true
 	elseif playerInteractionTypeID == Enum.PlayerInteractionType.GuildBanker then
@@ -2429,6 +2458,8 @@ function R:OnPlayerInteractionFrameShow(event, playerInteractionTypeID)
 end
 
 function R:OnPlayerInteractionFrameHide(event, playerInteractionTypeID)
+	Rarity.InteractionDebug:LogInteractionSnapshot(event, playerInteractionTypeID)
+
 	if playerInteractionTypeID == Enum.PlayerInteractionType.Banker then
 		Rarity.isBankOpen = false
 	elseif playerInteractionTypeID == Enum.PlayerInteractionType.GuildBanker then
@@ -2440,6 +2471,18 @@ function R:OnPlayerInteractionFrameHide(event, playerInteractionTypeID)
 	elseif playerInteractionTypeID == Enum.PlayerInteractionType.MailInfo then
 		Rarity.isMailboxOpen = false
 	end
+end
+
+function R:OnInteractionTargetChanged(event)
+	Rarity.InteractionDebug:LogInteractionSnapshot(event)
+end
+
+function R:OnInteractionLootEvent(event, ...)
+	Rarity.InteractionDebug:LogLootEvent(event, ...)
+end
+
+function R:OnInteractionDebugEvent(event, ...)
+	Rarity.InteractionDebug:LogEvent(event, ...)
 end
 
 Rarity.EventHandlers = EventHandlers

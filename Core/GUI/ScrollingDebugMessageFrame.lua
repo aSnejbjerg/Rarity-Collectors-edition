@@ -104,6 +104,16 @@ function ScrollingDebugMessageFrame:Toggle()
 	self.frame:SetShown(not self.frame:IsShown())
 end
 
+function ScrollingDebugMessageFrame:Show()
+	self:UpdateDisplayedMessages()
+	self.frame:Show()
+end
+
+function ScrollingDebugMessageFrame:Clear()
+	self.frame.Messages:Clear()
+	self:UpdateDisplayedMessages()
+end
+
 function ScrollingDebugMessageFrame:UpdateDisplayedMessages()
 	local numMessagesAvailable = self.frame.Messages:GetNumMessages()
 	FauxScrollFrame_Update(self.frame.Scroll, numMessagesAvailable, self.numMessagesToDisplay, 12)
