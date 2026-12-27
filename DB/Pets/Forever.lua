@@ -145,6 +145,7 @@ local foreverPets = {
 		itemId = 8490,
 		npcs = { 645 },
 		spellId = 10677,
+		blackMarket = true,
 		coords = { { m = CONSTANTS.UIMAPIDS.DEADMINES } }, -- No UIMAPID in dungeons. Need to change to Instance ID.
 	},
 	-- WoW Forever exclusives start here
@@ -199,6 +200,7 @@ local foreverPets = {
 		npcs = { 10660, 10661, 10659 },
 		chance = 100,
 		creatureId = 7547,
+		blackMarket = true,
 		coords = { { m = CONSTANTS.UIMAPIDS.FOREVER_WINTERSPRING, x = 59.4, y = 61.5 } },
 	},
 	["Cat Carrier (Corrupted Kitten)"] = {
@@ -210,7 +212,8 @@ local foreverPets = {
 		itemId = 11903,
 		npcs = { 260422 },
 		chance = 100,
-		creatureId = 11903,
+		creatureId = 9936,
+		blackMarket = true,
 		coords = { { m = CONSTANTS.UIMAPIDS.FOREVER_HYJAL, x = 47.8, y = 70.0 } },
 	},
 	["Shaking Egg"] = {
@@ -247,6 +250,7 @@ local foreverPets = {
 		items = { 249900 },
 		chance = 20,
 		creatureId = 249702,
+		blackMarket = true,
 		coords = { { m = CONSTANTS.UIMAPIDS.BLACKMAW_HOLD } }, -- Will need to use instance ID here, there is no MAPID.
 	},
 }
