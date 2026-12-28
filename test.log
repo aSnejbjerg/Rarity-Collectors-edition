@@ -1,0 +1,1456 @@
+test 1 - (looted Nest of Unusual Materials)
+
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT_SOURCE slot=1 source=1 guid=GameObject-0-3782-2222-15863279-369336-BA23D2538C parsed=GameObject:369336
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT_SOURCE slot=1 source=2 guid=5 parsed=5:unknown
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT_SLOT slot=2 texture=1029027 name=Relic Fragment quantity=6 currencyID=nil quality=2 locked=false isQuestItem=false questID=nil isActive=nil link=[Relic Fragment]
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT_SOURCE slot=2 source=1 guid=GameObject-0-3782-2222-15863279-369336-BA23D2538C parsed=GameObject:369336
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT_SOURCE slot=2 source=2 guid=2 parsed=2:unknown
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT_SLOT slot=3 texture=134223 name=Wafting Koricone quantity=8 currencyID=nil quality=2 locked=false isQuestItem=false questID=nil isActive=nil link=[Wafting Koricone]
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT_SOURCE slot=3 source=1 guid=GameObject-0-3782-2222-15863279-369336-BA23D2538C parsed=GameObject:369336
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT_SOURCE slot=3 source=2 guid=8 parsed=8:unknown
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT_SLOT slot=4 texture=nil name=nil quantity=nil currencyID=nil quality=nil locked=nil isQuestItem=nil questID=nil isActive=nil link=[]
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT_SOURCE slot=4 source=1 guid=GameObject-0-3782-2222-15863279-369336-BA23D2538C parsed=GameObject:369336
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT_SOURCE slot=4 source=2 guid=4 parsed=4:unknown
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT event=LOOT_SLOT_CLEARED args=[4]
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] EVENT LOOT_SLOT_CLEARED args=[]
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOCATION mapID=1961 mapName=Korthia zone=Korthia subzone= x=0.63731598854065 y=0.31448256969452 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] UNIT token=target exists=false name=nil guid=nil parsed=nil
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] TOOLTIP line=1 text=Nest of Unusual Materials
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT numItems=4
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT_SLOT slot=1 texture=458717 name=Small Gromit Bones quantity=5 currencyID=nil quality=0 locked=false isQuestItem=false questID=nil isActive=nil link=[Small Gromit Bones]
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT_SOURCE slot=1 source=1 guid=GameObject-0-3782-2222-15863279-369336-BA23D2538C parsed=GameObject:369336
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT_SOURCE slot=1 source=2 guid=5 parsed=5:unknown
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT_SLOT slot=2 texture=1029027 name=Relic Fragment quantity=6 currencyID=nil quality=2 locked=false isQuestItem=false questID=nil isActive=nil link=[Relic Fragment]
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT_SOURCE slot=2 source=1 guid=GameObject-0-3782-2222-15863279-369336-BA23D2538C parsed=GameObject:369336
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT_SOURCE slot=2 source=2 guid=2 parsed=2:unknown
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT_SLOT slot=3 texture=134223 name=Wafting Koricone quantity=8 currencyID=nil quality=2 locked=false isQuestItem=false questID=nil isActive=nil link=[Wafting Koricone]
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT_SOURCE slot=3 source=1 guid=GameObject-0-3782-2222-15863279-369336-BA23D2538C parsed=GameObject:369336
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT_SOURCE slot=3 source=2 guid=8 parsed=8:unknown
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT_SLOT slot=4 texture=nil name=nil quantity=nil currencyID=nil quality=nil locked=nil isQuestItem=nil questID=nil isActive=nil link=[]
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT event=LOOT_SLOT_CLEARED args=[3]
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] EVENT LOOT_SLOT_CLEARED args=[]
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOCATION mapID=1961 mapName=Korthia zone=Korthia subzone= x=0.63731598854065 y=0.31448256969452 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] UNIT token=target exists=false name=nil guid=nil parsed=nil
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] TOOLTIP line=1 text=Nest of Unusual Materials
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT numItems=4
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT_SLOT slot=1 texture=458717 name=Small Gromit Bones quantity=5 currencyID=nil quality=0 locked=false isQuestItem=false questID=nil isActive=nil link=[Small Gromit Bones]
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT_SOURCE slot=1 source=1 guid=GameObject-0-3782-2222-15863279-369336-BA23D2538C parsed=GameObject:369336
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT_SOURCE slot=1 source=2 guid=5 parsed=5:unknown
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT_SLOT slot=2 texture=1029027 name=Relic Fragment quantity=6 currencyID=nil quality=2 locked=false isQuestItem=false questID=nil isActive=nil link=[Relic Fragment]
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT_SOURCE slot=2 source=1 guid=GameObject-0-3782-2222-15863279-369336-BA23D2538C parsed=GameObject:369336
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT_SOURCE slot=2 source=2 guid=2 parsed=2:unknown
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT_SLOT slot=3 texture=nil name=nil quantity=nil currencyID=nil quality=nil locked=nil isQuestItem=nil questID=nil isActive=nil link=[]
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT_SOURCE slot=3 source=1 guid=GameObject-0-3782-2222-15863279-369336-BA23D2538C parsed=GameObject:369336
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT_SOURCE slot=3 source=2 guid=8 parsed=8:unknown
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT_SLOT slot=4 texture=nil name=nil quantity=nil currencyID=nil quality=nil locked=nil isQuestItem=nil questID=nil isActive=nil link=[]
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT event=LOOT_SLOT_CLEARED args=[3]
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] EVENT LOOT_SLOT_CLEARED args=[]
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOCATION mapID=1961 mapName=Korthia zone=Korthia subzone= x=0.63731598854065 y=0.31448256969452 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] UNIT token=target exists=false name=nil guid=nil parsed=nil
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] TOOLTIP line=1 text=Nest of Unusual Materials
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT numItems=4
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT_SLOT slot=1 texture=458717 name=Small Gromit Bones quantity=5 currencyID=nil quality=0 locked=false isQuestItem=false questID=nil isActive=nil link=[Small Gromit Bones]
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT_SOURCE slot=1 source=1 guid=GameObject-0-3782-2222-15863279-369336-BA23D2538C parsed=GameObject:369336
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT_SOURCE slot=1 source=2 guid=5 parsed=5:unknown
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT_SLOT slot=2 texture=1029027 name=Relic Fragment quantity=6 currencyID=nil quality=2 locked=false isQuestItem=false questID=nil isActive=nil link=[Relic Fragment]
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT_SOURCE slot=2 source=1 guid=GameObject-0-3782-2222-15863279-369336-BA23D2538C parsed=GameObject:369336
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT_SOURCE slot=2 source=2 guid=2 parsed=2:unknown
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT_SLOT slot=3 texture=nil name=nil quantity=nil currencyID=nil quality=nil locked=nil isQuestItem=nil questID=nil isActive=nil link=[]
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT_SLOT slot=4 texture=nil name=nil quantity=nil currencyID=nil quality=nil locked=nil isQuestItem=nil questID=nil isActive=nil link=[]
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT event=LOOT_SLOT_CLEARED args=[2]
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] EVENT LOOT_SLOT_CLEARED args=[]
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOCATION mapID=1961 mapName=Korthia zone=Korthia subzone= x=0.63731598854065 y=0.31448256969452 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] UNIT token=target exists=false name=nil guid=nil parsed=nil
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] TOOLTIP line=1 text=Nest of Unusual Materials
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT numItems=4
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT_SLOT slot=1 texture=458717 name=Small Gromit Bones quantity=5 currencyID=nil quality=0 locked=false isQuestItem=false questID=nil isActive=nil link=[Small Gromit Bones]
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT_SOURCE slot=1 source=1 guid=GameObject-0-3782-2222-15863279-369336-BA23D2538C parsed=GameObject:369336
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT_SOURCE slot=1 source=2 guid=5 parsed=5:unknown
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT_SLOT slot=2 texture=nil name=nil quantity=nil currencyID=nil quality=nil locked=nil isQuestItem=nil questID=nil isActive=nil link=[]
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT_SOURCE slot=2 source=1 guid=GameObject-0-3782-2222-15863279-369336-BA23D2538C parsed=GameObject:369336
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT_SOURCE slot=2 source=2 guid=4 parsed=4:unknown
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT_SLOT slot=3 texture=nil name=nil quantity=nil currencyID=nil quality=nil locked=nil isQuestItem=nil questID=nil isActive=nil link=[]
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT_SLOT slot=4 texture=nil name=nil quantity=nil currencyID=nil quality=nil locked=nil isQuestItem=nil questID=nil isActive=nil link=[]
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT event=LOOT_SLOT_CLEARED args=[2]
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] EVENT LOOT_SLOT_CLEARED args=[]
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOCATION mapID=1961 mapName=Korthia zone=Korthia subzone= x=0.63731598854065 y=0.31448256969452 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] UNIT token=target exists=false name=nil guid=nil parsed=nil
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] TOOLTIP line=1 text=Nest of Unusual Materials
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT numItems=4
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT_SLOT slot=1 texture=458717 name=Small Gromit Bones quantity=5 currencyID=nil quality=0 locked=false isQuestItem=false questID=nil isActive=nil link=[Small Gromit Bones]
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT_SOURCE slot=1 source=1 guid=GameObject-0-3782-2222-15863279-369336-BA23D2538C parsed=GameObject:369336
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT_SOURCE slot=1 source=2 guid=5 parsed=5:unknown
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT_SLOT slot=2 texture=nil name=nil quantity=nil currencyID=nil quality=nil locked=nil isQuestItem=nil questID=nil isActive=nil link=[]
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT_SLOT slot=3 texture=nil name=nil quantity=nil currencyID=nil quality=nil locked=nil isQuestItem=nil questID=nil isActive=nil link=[]
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT_SLOT slot=4 texture=nil name=nil quantity=nil currencyID=nil quality=nil locked=nil isQuestItem=nil questID=nil isActive=nil link=[]
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT event=LOOT_OPENED args=[true, false]
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] EVENT LOOT_OPENED args=[]
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOCATION mapID=1961 mapName=Korthia zone=Korthia subzone= x=0.63731598854065 y=0.31448256969452 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] UNIT token=target exists=false name=nil guid=nil parsed=nil
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] TOOLTIP line=1 text=Nest of Unusual Materials
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT numItems=4
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT_SLOT slot=1 texture=458717 name=Small Gromit Bones quantity=5 currencyID=nil quality=0 locked=false isQuestItem=false questID=nil isActive=nil link=[Small Gromit Bones]
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT_SOURCE slot=1 source=1 guid=GameObject-0-3782-2222-15863279-369336-BA23D2538C parsed=GameObject:369336
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT_SOURCE slot=1 source=2 guid=5 parsed=5:unknown
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT_SLOT slot=2 texture=nil name=nil quantity=nil currencyID=nil quality=nil locked=nil isQuestItem=nil questID=nil isActive=nil link=[]
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT_SLOT slot=3 texture=nil name=nil quantity=nil currencyID=nil quality=nil locked=nil isQuestItem=nil questID=nil isActive=nil link=[]
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT_SLOT slot=4 texture=nil name=nil quantity=nil currencyID=nil quality=nil locked=nil isQuestItem=nil questID=nil isActive=nil link=[]
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT event=LOOT_READY args=[true]
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] EVENT LOOT_READY args=[]
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOCATION mapID=1961 mapName=Korthia zone=Korthia subzone= x=0.63731598854065 y=0.31448256969452 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] UNIT token=target exists=false name=nil guid=nil parsed=nil
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] TOOLTIP line=1 text=Nest of Unusual Materials
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT numItems=4
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT_SLOT slot=1 texture=458717 name=Small Gromit Bones quantity=5 currencyID=nil quality=0 locked=false isQuestItem=false questID=nil isActive=nil link=[Small Gromit Bones]
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT_SOURCE slot=1 source=1 guid=GameObject-0-3782-2222-15863279-369336-BA23D2538C parsed=GameObject:369336
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT_SOURCE slot=1 source=2 guid=5 parsed=5:unknown
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT_SLOT slot=2 texture=nil name=nil quantity=nil currencyID=nil quality=nil locked=nil isQuestItem=nil questID=nil isActive=nil link=[]
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT_SLOT slot=3 texture=nil name=nil quantity=nil currencyID=nil quality=nil locked=nil isQuestItem=nil questID=nil isActive=nil link=[]
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT_SLOT slot=4 texture=nil name=nil quantity=nil currencyID=nil quality=nil locked=nil isQuestItem=nil questID=nil isActive=nil link=[]
+[2026-12-28 16:58:21] (Debug) LOOT_READY with target: N/A
+[2026-12-28 16:58:21] (Debug) Session is locked; ignoring this LOOT_READY event
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] EVENT CURSOR_CHANGED args=[]
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOCATION mapID=1961 mapName=Korthia zone=Korthia subzone= x=0.63731598854065 y=0.31448256969452 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] UNIT token=target exists=false name=nil guid=nil parsed=nil
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] TOOLTIP line=1 text=Nest of Unusual Materials
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 16:58:21] (Debug) Getting world target Nest of Unusual Materials
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT event=LOOT_SLOT_CLEARED args=[1]
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] EVENT LOOT_SLOT_CLEARED args=[]
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOCATION mapID=1961 mapName=Korthia zone=Korthia subzone= x=0.63731598854065 y=0.31448256969452 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] UNIT token=target exists=false name=nil guid=nil parsed=nil
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] TOOLTIP line=1 text=Small Gromit Bones
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] TOOLTIP line=2 text=Binds when picked up
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] TOOLTIP line=3 text=Sell Price: 6|A:coin-gold:14:14:2:0|a 3|A:coin-silver:14:14:2:0|a 10|A:coin-copper:14:14:2:0|a
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] TOOLTIP line=4 text=Vendor
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT numItems=4
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT_SLOT slot=1 texture=nil name=nil quantity=nil currencyID=nil quality=nil locked=nil isQuestItem=nil questID=nil isActive=nil link=[]
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT_SOURCE slot=1 source=1 guid=GameObject-0-3782-2222-15863279-369336-BA23D2538C parsed=GameObject:369336
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT_SOURCE slot=1 source=2 guid=5 parsed=5:unknown
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT_SLOT slot=2 texture=nil name=nil quantity=nil currencyID=nil quality=nil locked=nil isQuestItem=nil questID=nil isActive=nil link=[]
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT_SLOT slot=3 texture=nil name=nil quantity=nil currencyID=nil quality=nil locked=nil isQuestItem=nil questID=nil isActive=nil link=[]
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT_SLOT slot=4 texture=nil name=nil quantity=nil currencyID=nil quality=nil locked=nil isQuestItem=nil questID=nil isActive=nil link=[]
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT event=LOOT_CLOSED args=[]
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] EVENT LOOT_CLOSED args=[]
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOCATION mapID=1961 mapName=Korthia zone=Korthia subzone= x=0.63731598854065 y=0.31448256969452 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] UNIT token=target exists=false name=nil guid=nil parsed=nil
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] TOOLTIP line=1 text=Small Gromit Bones
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] TOOLTIP line=2 text=Binds when picked up
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] TOOLTIP line=3 text=Sell Price: 6|A:coin-gold:14:14:2:0|a 3|A:coin-silver:14:14:2:0|a 10|A:coin-copper:14:14:2:0|a
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] TOOLTIP line=4 text=Vendor
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT numItems=4
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT_SLOT slot=1 texture=nil name=nil quantity=nil currencyID=nil quality=nil locked=nil isQuestItem=nil questID=nil isActive=nil link=[]
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT_SLOT slot=2 texture=nil name=nil quantity=nil currencyID=nil quality=nil locked=nil isQuestItem=nil questID=nil isActive=nil link=[]
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT_SLOT slot=3 texture=nil name=nil quantity=nil currencyID=nil quality=nil locked=nil isQuestItem=nil questID=nil isActive=nil link=[]
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT_SLOT slot=4 texture=nil name=nil quantity=nil currencyID=nil quality=nil locked=nil isQuestItem=nil questID=nil isActive=nil link=[]
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT event=LOOT_CLOSED args=[]
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] EVENT LOOT_CLOSED args=[]
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOCATION mapID=1961 mapName=Korthia zone=Korthia subzone= x=0.63731598854065 y=0.31448256969452 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] UNIT token=target exists=false name=nil guid=nil parsed=nil
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] TOOLTIP line=1 text=Small Gromit Bones
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] TOOLTIP line=2 text=Binds when picked up
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] TOOLTIP line=3 text=Sell Price: 6|A:coin-gold:14:14:2:0|a 3|A:coin-silver:14:14:2:0|a 10|A:coin-copper:14:14:2:0|a
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] TOOLTIP line=4 text=Vendor
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOOT numItems=0
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] EVENT CHAT_MSG_LOOT args=[You receive loot: [Encrypted Korthian Journal]x4, Shelinka-Drak'thul, , , Shelinka-Drak'thul, , 0, 0, , 0, 19, Player-1092-06DCE464, 0, false, false, false, false, <table>]
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOCATION mapID=1961 mapName=Korthia zone=Korthia subzone= x=0.63731598854065 y=0.31448256969452 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] UNIT token=target exists=false name=nil guid=nil parsed=nil
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] TOOLTIP line=1 text=Small Gromit Bones
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] TOOLTIP line=2 text=Binds when picked up
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] TOOLTIP line=3 text=Sell Price: 6|A:coin-gold:14:14:2:0|a 3|A:coin-silver:14:14:2:0|a 10|A:coin-copper:14:14:2:0|a
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] TOOLTIP line=4 text=Vendor
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] EVENT CHAT_MSG_LOOT args=[You receive loot: [Wafting Koricone]x8, Shelinka-Drak'thul, , , Shelinka-Drak'thul, , 0, 0, , 0, 20, Player-1092-06DCE464, 0, false, false, false, false, <table>]
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOCATION mapID=1961 mapName=Korthia zone=Korthia subzone= x=0.63731598854065 y=0.31448256969452 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] UNIT token=target exists=false name=nil guid=nil parsed=nil
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] TOOLTIP line=1 text=Small Gromit Bones
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] TOOLTIP line=2 text=Binds when picked up
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] TOOLTIP line=3 text=Sell Price: 6|A:coin-gold:14:14:2:0|a 3|A:coin-silver:14:14:2:0|a 10|A:coin-copper:14:14:2:0|a
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] TOOLTIP line=4 text=Vendor
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] SPELL event=UNIT_SPELLCAST_SUCCEEDED unit=player spellID=345526 spellName=Kill Credit to Player Only iconID=136243 castGUID=Cast-3-62401-2222-15713372-345526-947B867965
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] SPELL event=UNIT_SPELLCAST_SUCCEEDED extra args=[]
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] EVENT UNIT_SPELLCAST_SUCCEEDED args=[]
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOCATION mapID=1961 mapName=Korthia zone=Korthia subzone= x=0.63731598854065 y=0.31448256969452 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] UNIT token=target exists=false name=nil guid=nil parsed=nil
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] TOOLTIP line=1 text=Small Gromit Bones
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] TOOLTIP line=2 text=Binds when picked up
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] TOOLTIP line=3 text=Sell Price: 6|A:coin-gold:14:14:2:0|a 3|A:coin-silver:14:14:2:0|a 10|A:coin-copper:14:14:2:0|a
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] TOOLTIP line=4 text=Vendor
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] EVENT CHAT_MSG_LOOT args=[You receive loot: [Relic Fragment]x6, Shelinka-Drak'thul, , , Shelinka-Drak'thul, , 0, 0, , 0, 21, Player-1092-06DCE464, 0, false, false, false, false, <table>]
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOCATION mapID=1961 mapName=Korthia zone=Korthia subzone= x=0.63731598854065 y=0.31448256969452 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] UNIT token=target exists=false name=nil guid=nil parsed=nil
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] TOOLTIP line=1 text=Small Gromit Bones
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] TOOLTIP line=2 text=Binds when picked up
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] TOOLTIP line=3 text=Sell Price: 6|A:coin-gold:14:14:2:0|a 3|A:coin-silver:14:14:2:0|a 10|A:coin-copper:14:14:2:0|a
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] TOOLTIP line=4 text=Vendor
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] EVENT CHAT_MSG_LOOT args=[You receive loot: [Small Gromit Bones]x5, Shelinka-Drak'thul, , , Shelinka-Drak'thul, , 0, 0, , 0, 22, Player-1092-06DCE464, 0, false, false, false, false, <table>]
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] LOCATION mapID=1961 mapName=Korthia zone=Korthia subzone= x=0.63731598854065 y=0.31448256969452 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] UNIT token=target exists=false name=nil guid=nil parsed=nil
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] TOOLTIP line=1 text=Small Gromit Bones
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] TOOLTIP line=2 text=Binds when picked up
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] TOOLTIP line=3 text=Sell Price: 6|A:coin-gold:14:14:2:0|a 3|A:coin-silver:14:14:2:0|a 10|A:coin-copper:14:14:2:0|a
+[2026-12-28 16:58:21] (InteractionDebug) [INT-D] TOOLTIP line=4 text=Vendor
+[2026-12-28 16:58:22] (Debug) Unlocking session to continue scanning for new LOOT_READY events
+[2026-12-28 16:58:22] (InteractionDebug) [INT-D] SESSION_STOPPED
+
+
+test 2 (looted Mawsworn Cache)
+
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] UNIT token=target exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] TOOLTIP line=1 text=Mawsworn Cache
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 17:01:03] (Debug) OnSpellcastSucceeded triggered with relevant spell 3365
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] SPELL event=UNIT_SPELLCAST_STOP unit=player spellID=3365 spellName=Opening iconID=134237 castGUID=Cast-3-42287-2222-7434267-3365-D5A17AB895
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] SPELL event=UNIT_SPELLCAST_STOP extra args=[]
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] EVENT UNIT_SPELLCAST_STOP args=[]
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOCATION mapID=1961 mapName=Korthia zone=Korthia subzone=Scholar's Den x=0.63015019893646 y=0.34855216741562 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] UNIT token=target exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] TOOLTIP line=1 text=Mawsworn Cache
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 17:01:03] (Debug) Getting world target Mawsworn Cache
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT event=LOOT_READY args=[true]
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] EVENT LOOT_READY args=[]
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOCATION mapID=1961 mapName=Korthia zone=Korthia subzone=Scholar's Den x=0.63015019893646 y=0.34855216741562 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] UNIT token=target exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] TOOLTIP line=1 text=Mawsworn Cache
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT numItems=4
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT_SLOT slot=1 texture=1029027 name=Relic Fragment quantity=4 currencyID=nil quality=2 locked=false isQuestItem=false questID=nil isActive=nil link=[Relic Fragment]
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT_SOURCE slot=1 source=1 guid=GameObject-0-34033-2222-5211821-368876-059B1C4410 parsed=GameObject:368876
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT_SOURCE slot=1 source=2 guid=4 parsed=4:unknown
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT_SLOT slot=2 texture=3743739 name=Stygia quantity=52 currencyID=1767 quality=1 locked=false isQuestItem=false questID=nil isActive=nil link=[Stygia]
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT_SOURCE slot=2 source=1 guid=GameObject-0-34033-2222-5211821-368876-059B1C4410 parsed=GameObject:368876
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT_SOURCE slot=2 source=2 guid=42 parsed=42:unknown
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT_SLOT slot=3 texture=132859 name=Crystallized Soul Dust quantity=5 currencyID=nil quality=0 locked=false isQuestItem=false questID=nil isActive=nil link=[Crystallized Soul Dust]
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT_SOURCE slot=3 source=1 guid=GameObject-0-34033-2222-5211821-368876-059B1C4410 parsed=GameObject:368876
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT_SOURCE slot=3 source=2 guid=5 parsed=5:unknown
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT_SLOT slot=4 texture=959802 name=Infused Dendrite quantity=8 currencyID=nil quality=2 locked=false isQuestItem=false questID=nil isActive=nil link=[Infused Dendrite]
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT_SOURCE slot=4 source=1 guid=GameObject-0-34033-2222-5211821-368876-059B1C4410 parsed=GameObject:368876
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT_SOURCE slot=4 source=2 guid=8 parsed=8:unknown
+[2026-12-28 17:01:03] (Debug) LOOT_READY with target: N/A
+[2026-12-28 17:01:03] (Debug) Locking session for 1 second(s) to prevent duplicate attempts from being counted
+[2026-12-28 17:01:03] (Debug) Opened something
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT event=LOOT_SLOT_CLEARED args=[4]
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] EVENT LOOT_SLOT_CLEARED args=[]
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOCATION mapID=1961 mapName=Korthia zone=Korthia subzone=Scholar's Den x=0.63015019893646 y=0.34855216741562 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] UNIT token=target exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] TOOLTIP line=1 text=Mawsworn Cache
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT numItems=4
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT_SLOT slot=1 texture=1029027 name=Relic Fragment quantity=4 currencyID=nil quality=2 locked=false isQuestItem=false questID=nil isActive=nil link=[Relic Fragment]
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT_SOURCE slot=1 source=1 guid=GameObject-0-34033-2222-5211821-368876-059B1C4410 parsed=GameObject:368876
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT_SOURCE slot=1 source=2 guid=4 parsed=4:unknown
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT_SLOT slot=2 texture=3743739 name=Stygia quantity=52 currencyID=1767 quality=1 locked=false isQuestItem=false questID=nil isActive=nil link=[Stygia]
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT_SOURCE slot=2 source=1 guid=GameObject-0-34033-2222-5211821-368876-059B1C4410 parsed=GameObject:368876
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT_SOURCE slot=2 source=2 guid=42 parsed=42:unknown
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT_SLOT slot=3 texture=132859 name=Crystallized Soul Dust quantity=5 currencyID=nil quality=0 locked=false isQuestItem=false questID=nil isActive=nil link=[Crystallized Soul Dust]
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT_SOURCE slot=3 source=1 guid=GameObject-0-34033-2222-5211821-368876-059B1C4410 parsed=GameObject:368876
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT_SOURCE slot=3 source=2 guid=5 parsed=5:unknown
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT_SLOT slot=4 texture=nil name=nil quantity=nil currencyID=nil quality=nil locked=nil isQuestItem=nil questID=nil isActive=nil link=[]
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT_SOURCE slot=4 source=1 guid=GameObject-0-34033-2222-5211821-368876-059B1C4410 parsed=GameObject:368876
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT_SOURCE slot=4 source=2 guid=8 parsed=8:unknown
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT event=LOOT_SLOT_CLEARED args=[4]
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] EVENT LOOT_SLOT_CLEARED args=[]
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOCATION mapID=1961 mapName=Korthia zone=Korthia subzone=Scholar's Den x=0.63015019893646 y=0.34855216741562 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] UNIT token=target exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] TOOLTIP line=1 text=Mawsworn Cache
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT numItems=4
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT_SLOT slot=1 texture=1029027 name=Relic Fragment quantity=4 currencyID=nil quality=2 locked=false isQuestItem=false questID=nil isActive=nil link=[Relic Fragment]
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT_SOURCE slot=1 source=1 guid=GameObject-0-34033-2222-5211821-368876-059B1C4410 parsed=GameObject:368876
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT_SOURCE slot=1 source=2 guid=4 parsed=4:unknown
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT_SLOT slot=2 texture=3743739 name=Stygia quantity=52 currencyID=1767 quality=1 locked=false isQuestItem=false questID=nil isActive=nil link=[Stygia]
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT_SOURCE slot=2 source=1 guid=GameObject-0-34033-2222-5211821-368876-059B1C4410 parsed=GameObject:368876
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT_SOURCE slot=2 source=2 guid=42 parsed=42:unknown
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT_SLOT slot=3 texture=132859 name=Crystallized Soul Dust quantity=5 currencyID=nil quality=0 locked=false isQuestItem=false questID=nil isActive=nil link=[Crystallized Soul Dust]
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT_SOURCE slot=3 source=1 guid=GameObject-0-34033-2222-5211821-368876-059B1C4410 parsed=GameObject:368876
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT_SOURCE slot=3 source=2 guid=5 parsed=5:unknown
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT_SLOT slot=4 texture=nil name=nil quantity=nil currencyID=nil quality=nil locked=nil isQuestItem=nil questID=nil isActive=nil link=[]
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT event=LOOT_SLOT_CLEARED args=[3]
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] EVENT LOOT_SLOT_CLEARED args=[]
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOCATION mapID=1961 mapName=Korthia zone=Korthia subzone=Scholar's Den x=0.63015019893646 y=0.34855216741562 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] UNIT token=target exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] TOOLTIP line=1 text=Mawsworn Cache
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT numItems=4
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT_SLOT slot=1 texture=1029027 name=Relic Fragment quantity=4 currencyID=nil quality=2 locked=false isQuestItem=false questID=nil isActive=nil link=[Relic Fragment]
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT_SOURCE slot=1 source=1 guid=GameObject-0-34033-2222-5211821-368876-059B1C4410 parsed=GameObject:368876
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT_SOURCE slot=1 source=2 guid=4 parsed=4:unknown
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT_SLOT slot=2 texture=3743739 name=Stygia quantity=52 currencyID=1767 quality=1 locked=false isQuestItem=false questID=nil isActive=nil link=[Stygia]
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT_SOURCE slot=2 source=1 guid=GameObject-0-34033-2222-5211821-368876-059B1C4410 parsed=GameObject:368876
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT_SOURCE slot=2 source=2 guid=42 parsed=42:unknown
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT_SLOT slot=3 texture=nil name=nil quantity=nil currencyID=nil quality=nil locked=nil isQuestItem=nil questID=nil isActive=nil link=[]
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT_SOURCE slot=3 source=1 guid=GameObject-0-34033-2222-5211821-368876-059B1C4410 parsed=GameObject:368876
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT_SOURCE slot=3 source=2 guid=5 parsed=5:unknown
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT_SLOT slot=4 texture=nil name=nil quantity=nil currencyID=nil quality=nil locked=nil isQuestItem=nil questID=nil isActive=nil link=[]
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT event=LOOT_SLOT_CLEARED args=[3]
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] EVENT LOOT_SLOT_CLEARED args=[]
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOCATION mapID=1961 mapName=Korthia zone=Korthia subzone=Scholar's Den x=0.63015019893646 y=0.34855216741562 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] UNIT token=target exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] TOOLTIP line=1 text=Mawsworn Cache
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT numItems=4
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT_SLOT slot=1 texture=1029027 name=Relic Fragment quantity=4 currencyID=nil quality=2 locked=false isQuestItem=false questID=nil isActive=nil link=[Relic Fragment]
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT_SOURCE slot=1 source=1 guid=GameObject-0-34033-2222-5211821-368876-059B1C4410 parsed=GameObject:368876
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT_SOURCE slot=1 source=2 guid=4 parsed=4:unknown
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT_SLOT slot=2 texture=3743739 name=Stygia quantity=52 currencyID=1767 quality=1 locked=false isQuestItem=false questID=nil isActive=nil link=[Stygia]
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT_SOURCE slot=2 source=1 guid=GameObject-0-34033-2222-5211821-368876-059B1C4410 parsed=GameObject:368876
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT_SOURCE slot=2 source=2 guid=42 parsed=42:unknown
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT_SLOT slot=3 texture=nil name=nil quantity=nil currencyID=nil quality=nil locked=nil isQuestItem=nil questID=nil isActive=nil link=[]
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT_SLOT slot=4 texture=nil name=nil quantity=nil currencyID=nil quality=nil locked=nil isQuestItem=nil questID=nil isActive=nil link=[]
+[2026-12-28 17:01:03] (Debug) Currency updated (CURRENCY_DISPLAY_UPDATE)
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT event=LOOT_SLOT_CLEARED args=[2]
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] EVENT LOOT_SLOT_CLEARED args=[]
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOCATION mapID=1961 mapName=Korthia zone=Korthia subzone=Scholar's Den x=0.63015019893646 y=0.34855216741562 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] UNIT token=target exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] TOOLTIP line=1 text=Mawsworn Cache
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT numItems=4
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT_SLOT slot=1 texture=1029027 name=Relic Fragment quantity=4 currencyID=nil quality=2 locked=false isQuestItem=false questID=nil isActive=nil link=[Relic Fragment]
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT_SOURCE slot=1 source=1 guid=GameObject-0-34033-2222-5211821-368876-059B1C4410 parsed=GameObject:368876
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT_SOURCE slot=1 source=2 guid=4 parsed=4:unknown
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT_SLOT slot=2 texture=nil name=nil quantity=nil currencyID=nil quality=nil locked=nil isQuestItem=nil questID=nil isActive=nil link=[]
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT_SOURCE slot=2 source=1 guid=GameObject-0-34033-2222-5211821-368876-059B1C4410 parsed=GameObject:368876
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT_SOURCE slot=2 source=2 guid=10 parsed=10:unknown
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT_SLOT slot=3 texture=nil name=nil quantity=nil currencyID=nil quality=nil locked=nil isQuestItem=nil questID=nil isActive=nil link=[]
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT_SLOT slot=4 texture=nil name=nil quantity=nil currencyID=nil quality=nil locked=nil isQuestItem=nil questID=nil isActive=nil link=[]
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT event=LOOT_SLOT_CLEARED args=[2]
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] EVENT LOOT_SLOT_CLEARED args=[]
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOCATION mapID=1961 mapName=Korthia zone=Korthia subzone=Scholar's Den x=0.63015019893646 y=0.34855216741562 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] UNIT token=target exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] TOOLTIP line=1 text=Mawsworn Cache
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT numItems=4
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT_SLOT slot=1 texture=1029027 name=Relic Fragment quantity=4 currencyID=nil quality=2 locked=false isQuestItem=false questID=nil isActive=nil link=[Relic Fragment]
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT_SOURCE slot=1 source=1 guid=GameObject-0-34033-2222-5211821-368876-059B1C4410 parsed=GameObject:368876
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT_SOURCE slot=1 source=2 guid=4 parsed=4:unknown
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT_SLOT slot=2 texture=nil name=nil quantity=nil currencyID=nil quality=nil locked=nil isQuestItem=nil questID=nil isActive=nil link=[]
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT_SLOT slot=3 texture=nil name=nil quantity=nil currencyID=nil quality=nil locked=nil isQuestItem=nil questID=nil isActive=nil link=[]
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT_SLOT slot=4 texture=nil name=nil quantity=nil currencyID=nil quality=nil locked=nil isQuestItem=nil questID=nil isActive=nil link=[]
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT event=LOOT_SLOT_CLEARED args=[1]
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] EVENT LOOT_SLOT_CLEARED args=[]
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOCATION mapID=1961 mapName=Korthia zone=Korthia subzone=Scholar's Den x=0.63015019893646 y=0.34855216741562 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] UNIT token=target exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] TOOLTIP line=1 text=Mawsworn Cache
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT numItems=4
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT_SLOT slot=1 texture=nil name=nil quantity=nil currencyID=nil quality=nil locked=nil isQuestItem=nil questID=nil isActive=nil link=[]
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT_SOURCE slot=1 source=1 guid=GameObject-0-34033-2222-5211821-368876-059B1C4410 parsed=GameObject:368876
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT_SOURCE slot=1 source=2 guid=4 parsed=4:unknown
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT_SLOT slot=2 texture=nil name=nil quantity=nil currencyID=nil quality=nil locked=nil isQuestItem=nil questID=nil isActive=nil link=[]
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT_SLOT slot=3 texture=nil name=nil quantity=nil currencyID=nil quality=nil locked=nil isQuestItem=nil questID=nil isActive=nil link=[]
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT_SLOT slot=4 texture=nil name=nil quantity=nil currencyID=nil quality=nil locked=nil isQuestItem=nil questID=nil isActive=nil link=[]
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT event=LOOT_CLOSED args=[]
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] EVENT LOOT_CLOSED args=[]
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOCATION mapID=1961 mapName=Korthia zone=Korthia subzone=Scholar's Den x=0.63015019893646 y=0.34855216741562 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] UNIT token=target exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] TOOLTIP line=1 text=Mawsworn Cache
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT numItems=4
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT_SLOT slot=1 texture=nil name=nil quantity=nil currencyID=nil quality=nil locked=nil isQuestItem=nil questID=nil isActive=nil link=[]
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT_SLOT slot=2 texture=nil name=nil quantity=nil currencyID=nil quality=nil locked=nil isQuestItem=nil questID=nil isActive=nil link=[]
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT_SLOT slot=3 texture=nil name=nil quantity=nil currencyID=nil quality=nil locked=nil isQuestItem=nil questID=nil isActive=nil link=[]
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT_SLOT slot=4 texture=nil name=nil quantity=nil currencyID=nil quality=nil locked=nil isQuestItem=nil questID=nil isActive=nil link=[]
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT event=LOOT_CLOSED args=[]
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] EVENT LOOT_CLOSED args=[]
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOCATION mapID=1961 mapName=Korthia zone=Korthia subzone=Scholar's Den x=0.63015019893646 y=0.34855216741562 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] UNIT token=target exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] TOOLTIP line=1 text=Mawsworn Cache
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOOT numItems=0
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] EVENT CHAT_MSG_LOOT args=[You receive loot: [Infused Dendrite]x8, Shelinka-Drak'thul, , , Shelinka-Drak'thul, , 0, 0, , 0, 24, Player-1092-06DCE464, 0, false, false, false, false, <table>]
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOCATION mapID=1961 mapName=Korthia zone=Korthia subzone=Scholar's Den x=0.63015019893646 y=0.34855216741562 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] UNIT token=target exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] TOOLTIP line=1 text=Mawsworn Cache
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] SPELL event=UNIT_SPELLCAST_SUCCEEDED unit=player spellID=345526 spellName=Kill Credit to Player Only iconID=136243 castGUID=Cast-3-59385-2222-6191969-345526-C20FB4BBC4
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] SPELL event=UNIT_SPELLCAST_SUCCEEDED extra args=[]
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] EVENT UNIT_SPELLCAST_SUCCEEDED args=[]
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOCATION mapID=1961 mapName=Korthia zone=Korthia subzone=Scholar's Den x=0.63015019893646 y=0.34855216741562 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] UNIT token=target exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] TOOLTIP line=1 text=Mawsworn Cache
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] EVENT CHAT_MSG_LOOT args=[You receive loot: [Crystallized Soul Dust]x5, Shelinka-Drak'thul, , , Shelinka-Drak'thul, , 0, 0, , 0, 25, Player-1092-06DCE464, 0, false, false, false, false, <table>]
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOCATION mapID=1961 mapName=Korthia zone=Korthia subzone=Scholar's Den x=0.63015019893646 y=0.34855216741562 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] UNIT token=target exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] TOOLTIP line=1 text=Mawsworn Cache
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] EVENT CHAT_MSG_LOOT args=[You receive loot: [Relic Fragment]x4, Shelinka-Drak'thul, , , Shelinka-Drak'thul, , 0, 0, , 0, 26, Player-1092-06DCE464, 0, false, false, false, false, <table>]
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] LOCATION mapID=1961 mapName=Korthia zone=Korthia subzone=Scholar's Den x=0.63015019893646 y=0.34855216741562 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] UNIT token=target exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] TOOLTIP line=1 text=Mawsworn Cache
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 17:01:03] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 17:01:04] (Debug) Unlocking session to continue scanning for new LOOT_READY events
+[2026-12-28 17:01:04] (InteractionDebug) [INT-D] SESSION_STOPPED
+
+test 3 (looted Invasive Mawshroom)
+
+[2026-12-28 17:03:19] (InteractionDebug) [INT-D] LOCATION mapID=1961 mapName=Korthia zone=Korthia subzone= x=0.48574334383011 y=0.41245001554489 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 17:03:19] (InteractionDebug) [INT-D] UNIT token=target exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:03:19] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:03:19] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:03:19] (InteractionDebug) [INT-D] TOOLTIP line=1 text=nil
+[2026-12-28 17:03:19] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 17:03:19] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 17:03:19] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 17:03:20] (InteractionDebug) [INT-D] EVENT CURSOR_CHANGED args=[]
+[2026-12-28 17:03:20] (InteractionDebug) [INT-D] LOCATION mapID=1961 mapName=Korthia zone=Korthia subzone= x=0.48574334383011 y=0.41245001554489 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 17:03:20] (InteractionDebug) [INT-D] UNIT token=target exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:03:20] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:03:20] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:03:20] (InteractionDebug) [INT-D] TOOLTIP line=1 text=Invasive Mawshroom
+[2026-12-28 17:03:20] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 17:03:20] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 17:03:20] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 17:03:20] (InteractionDebug) [INT-D] EVENT CURSOR_CHANGED args=[]
+[2026-12-28 17:03:20] (InteractionDebug) [INT-D] LOCATION mapID=1961 mapName=Korthia zone=Korthia subzone= x=0.48574334383011 y=0.41245001554489 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 17:03:20] (InteractionDebug) [INT-D] UNIT token=target exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:03:20] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:03:20] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:03:20] (InteractionDebug) [INT-D] TOOLTIP line=1 text=Invasive Mawshroom
+[2026-12-28 17:03:20] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 17:03:20] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 17:03:20] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 17:03:20] (InteractionDebug) [INT-D] SPELL event=UNIT_SPELLCAST_START unit=player spellID=3365 spellName=Opening iconID=134237 castGUID=Cast-3-25760-2222-6108971-3365-78734B7A28
+[2026-12-28 17:03:20] (InteractionDebug) [INT-D] SPELL event=UNIT_SPELLCAST_START extra args=[]
+[2026-12-28 17:03:20] (InteractionDebug) [INT-D] EVENT UNIT_SPELLCAST_START args=[]
+[2026-12-28 17:03:20] (InteractionDebug) [INT-D] LOCATION mapID=1961 mapName=Korthia zone=Korthia subzone= x=0.48574334383011 y=0.41245001554489 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 17:03:20] (InteractionDebug) [INT-D] UNIT token=target exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:03:20] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:03:20] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:03:20] (InteractionDebug) [INT-D] TOOLTIP line=1 text=Invasive Mawshroom
+[2026-12-28 17:03:20] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 17:03:20] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 17:03:20] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 17:03:20] (Debug) Detected relevant spell: 3365 ~ Opening
+[2026-12-28 17:03:20] (Debug) Fishing or opening something
+[2026-12-28 17:03:20] (Debug) Opening detected
+[2026-12-28 17:03:20] (Debug) Getting world target Invasive Mawshroom
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] SPELL event=UNIT_SPELLCAST_SUCCEEDED unit=player spellID=3365 spellName=Opening iconID=134237 castGUID=Cast-3-25760-2222-6108971-3365-78734B7A28
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] SPELL event=UNIT_SPELLCAST_SUCCEEDED extra args=[]
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] EVENT UNIT_SPELLCAST_SUCCEEDED args=[]
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] LOCATION mapID=1961 mapName=Korthia zone=Korthia subzone= x=0.48574334383011 y=0.41245001554489 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] UNIT token=target exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] TOOLTIP line=1 text=Invasive Mawshroom
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 17:03:21] (Debug) OnSpellcastSucceeded triggered with relevant spell 3365
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] SPELL event=UNIT_SPELLCAST_STOP unit=player spellID=3365 spellName=Opening iconID=134237 castGUID=Cast-3-25760-2222-6108971-3365-78734B7A28
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] SPELL event=UNIT_SPELLCAST_STOP extra args=[]
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] EVENT UNIT_SPELLCAST_STOP args=[]
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] LOCATION mapID=1961 mapName=Korthia zone=Korthia subzone= x=0.48574334383011 y=0.41245001554489 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] UNIT token=target exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] TOOLTIP line=1 text=Invasive Mawshroom
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 17:03:21] (Debug) Getting world target Invasive Mawshroom
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] LOOT event=LOOT_READY args=[true]
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] EVENT LOOT_READY args=[]
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] LOCATION mapID=1961 mapName=Korthia zone=Korthia subzone= x=0.48574334383011 y=0.41245001554489 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] UNIT token=target exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] TOOLTIP line=1 text=Invasive Mawshroom
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] LOOT numItems=3
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] LOOT_SLOT slot=1 texture=1029027 name=Relic Fragment quantity=6 currencyID=nil quality=2 locked=false isQuestItem=false questID=nil isActive=nil link=[Relic Fragment]
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] LOOT_SOURCE slot=1 source=1 guid=GameObject-0-48240-2222-3950320-369329-8F8F435B30 parsed=GameObject:369329
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] LOOT_SOURCE slot=1 source=2 guid=6 parsed=6:unknown
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] LOOT_SLOT slot=2 texture=3528446 name=Anima-Stained Glass Shards quantity=10 currencyID=nil quality=2 locked=false isQuestItem=false questID=nil isActive=nil link=[Anima-Stained Glass Shards]
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] LOOT_SOURCE slot=2 source=1 guid=GameObject-0-48240-2222-3950320-369329-8F8F435B30 parsed=GameObject:369329
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] LOOT_SOURCE slot=2 source=2 guid=10 parsed=10:unknown
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] LOOT_SLOT slot=3 texture=960686 name=Mawshroom Stem quantity=1 currencyID=nil quality=0 locked=false isQuestItem=false questID=nil isActive=nil link=[Mawshroom Stem]
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] LOOT_SOURCE slot=3 source=1 guid=GameObject-0-48240-2222-3950320-369329-8F8F435B30 parsed=GameObject:369329
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] LOOT_SOURCE slot=3 source=2 guid=1 parsed=1:unknown
+[2026-12-28 17:03:21] (Debug) LOOT_READY with target: N/A
+[2026-12-28 17:03:21] (Debug) Locking session for 1 second(s) to prevent duplicate attempts from being counted
+[2026-12-28 17:03:21] (Debug) Opened something
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] LOOT event=LOOT_SLOT_CLEARED args=[3]
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] EVENT LOOT_SLOT_CLEARED args=[]
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] LOCATION mapID=1961 mapName=Korthia zone=Korthia subzone= x=0.48574334383011 y=0.41245001554489 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] UNIT token=target exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] TOOLTIP line=1 text=Invasive Mawshroom
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] LOOT numItems=3
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] LOOT_SLOT slot=1 texture=1029027 name=Relic Fragment quantity=6 currencyID=nil quality=2 locked=false isQuestItem=false questID=nil isActive=nil link=[Relic Fragment]
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] LOOT_SOURCE slot=1 source=1 guid=GameObject-0-48240-2222-3950320-369329-8F8F435B30 parsed=GameObject:369329
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] LOOT_SOURCE slot=1 source=2 guid=6 parsed=6:unknown
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] LOOT_SLOT slot=2 texture=3528446 name=Anima-Stained Glass Shards quantity=10 currencyID=nil quality=2 locked=false isQuestItem=false questID=nil isActive=nil link=[Anima-Stained Glass Shards]
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] LOOT_SOURCE slot=2 source=1 guid=GameObject-0-48240-2222-3950320-369329-8F8F435B30 parsed=GameObject:369329
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] LOOT_SOURCE slot=2 source=2 guid=10 parsed=10:unknown
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] LOOT_SLOT slot=3 texture=nil name=nil quantity=nil currencyID=nil quality=nil locked=nil isQuestItem=nil questID=nil isActive=nil link=[]
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] LOOT_SOURCE slot=3 source=1 guid=GameObject-0-48240-2222-3950320-369329-8F8F435B30 parsed=GameObject:369329
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] LOOT_SOURCE slot=3 source=2 guid=1 parsed=1:unknown
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] LOOT event=LOOT_SLOT_CLEARED args=[3]
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] EVENT LOOT_SLOT_CLEARED args=[]
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] LOCATION mapID=1961 mapName=Korthia zone=Korthia subzone= x=0.48574334383011 y=0.41245001554489 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] UNIT token=target exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] TOOLTIP line=1 text=Invasive Mawshroom
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] LOOT numItems=3
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] LOOT_SLOT slot=1 texture=1029027 name=Relic Fragment quantity=6 currencyID=nil quality=2 locked=false isQuestItem=false questID=nil isActive=nil link=[Relic Fragment]
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] LOOT_SOURCE slot=1 source=1 guid=GameObject-0-48240-2222-3950320-369329-8F8F435B30 parsed=GameObject:369329
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] LOOT_SOURCE slot=1 source=2 guid=6 parsed=6:unknown
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] LOOT_SLOT slot=2 texture=3528446 name=Anima-Stained Glass Shards quantity=10 currencyID=nil quality=2 locked=false isQuestItem=false questID=nil isActive=nil link=[Anima-Stained Glass Shards]
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] LOOT_SOURCE slot=2 source=1 guid=GameObject-0-48240-2222-3950320-369329-8F8F435B30 parsed=GameObject:369329
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] LOOT_SOURCE slot=2 source=2 guid=10 parsed=10:unknown
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] LOOT_SLOT slot=3 texture=nil name=nil quantity=nil currencyID=nil quality=nil locked=nil isQuestItem=nil questID=nil isActive=nil link=[]
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] LOOT event=LOOT_SLOT_CLEARED args=[2]
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] EVENT LOOT_SLOT_CLEARED args=[]
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] LOCATION mapID=1961 mapName=Korthia zone=Korthia subzone= x=0.48574334383011 y=0.41245001554489 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] UNIT token=target exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] TOOLTIP line=1 text=Invasive Mawshroom
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] LOOT numItems=3
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] LOOT_SLOT slot=1 texture=1029027 name=Relic Fragment quantity=6 currencyID=nil quality=2 locked=false isQuestItem=false questID=nil isActive=nil link=[Relic Fragment]
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] LOOT_SOURCE slot=1 source=1 guid=GameObject-0-48240-2222-3950320-369329-8F8F435B30 parsed=GameObject:369329
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] LOOT_SOURCE slot=1 source=2 guid=6 parsed=6:unknown
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] LOOT_SLOT slot=2 texture=nil name=nil quantity=nil currencyID=nil quality=nil locked=nil isQuestItem=nil questID=nil isActive=nil link=[]
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] LOOT_SOURCE slot=2 source=1 guid=GameObject-0-48240-2222-3950320-369329-8F8F435B30 parsed=GameObject:369329
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] LOOT_SOURCE slot=2 source=2 guid=10 parsed=10:unknown
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] LOOT_SLOT slot=3 texture=nil name=nil quantity=nil currencyID=nil quality=nil locked=nil isQuestItem=nil questID=nil isActive=nil link=[]
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] LOOT event=LOOT_SLOT_CLEARED args=[2]
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] EVENT LOOT_SLOT_CLEARED args=[]
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] LOCATION mapID=1961 mapName=Korthia zone=Korthia subzone= x=0.48574334383011 y=0.41245001554489 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] UNIT token=target exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] TOOLTIP line=1 text=Invasive Mawshroom
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] LOOT numItems=3
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] LOOT_SLOT slot=1 texture=1029027 name=Relic Fragment quantity=6 currencyID=nil quality=2 locked=false isQuestItem=false questID=nil isActive=nil link=[Relic Fragment]
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] LOOT_SOURCE slot=1 source=1 guid=GameObject-0-48240-2222-3950320-369329-8F8F435B30 parsed=GameObject:369329
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] LOOT_SOURCE slot=1 source=2 guid=6 parsed=6:unknown
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] LOOT_SLOT slot=2 texture=nil name=nil quantity=nil currencyID=nil quality=nil locked=nil isQuestItem=nil questID=nil isActive=nil link=[]
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] LOOT_SLOT slot=3 texture=nil name=nil quantity=nil currencyID=nil quality=nil locked=nil isQuestItem=nil questID=nil isActive=nil link=[]
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] LOOT event=LOOT_SLOT_CLEARED args=[1]
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] EVENT LOOT_SLOT_CLEARED args=[]
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] LOCATION mapID=1961 mapName=Korthia zone=Korthia subzone= x=0.48574334383011 y=0.41245001554489 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] UNIT token=target exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] TOOLTIP line=1 text=Invasive Mawshroom
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] LOOT numItems=3
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] LOOT_SLOT slot=1 texture=nil name=nil quantity=nil currencyID=nil quality=nil locked=nil isQuestItem=nil questID=nil isActive=nil link=[]
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] LOOT_SOURCE slot=1 source=1 guid=GameObject-0-48240-2222-3950320-369329-8F8F435B30 parsed=GameObject:369329
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] LOOT_SOURCE slot=1 source=2 guid=6 parsed=6:unknown
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] LOOT_SLOT slot=2 texture=nil name=nil quantity=nil currencyID=nil quality=nil locked=nil isQuestItem=nil questID=nil isActive=nil link=[]
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] LOOT_SLOT slot=3 texture=nil name=nil quantity=nil currencyID=nil quality=nil locked=nil isQuestItem=nil questID=nil isActive=nil link=[]
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] LOOT event=LOOT_CLOSED args=[]
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] EVENT LOOT_CLOSED args=[]
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] LOCATION mapID=1961 mapName=Korthia zone=Korthia subzone= x=0.48574334383011 y=0.41245001554489 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] UNIT token=target exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] TOOLTIP line=1 text=Invasive Mawshroom
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] LOOT numItems=3
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] LOOT_SLOT slot=1 texture=nil name=nil quantity=nil currencyID=nil quality=nil locked=nil isQuestItem=nil questID=nil isActive=nil link=[]
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] LOOT_SLOT slot=2 texture=nil name=nil quantity=nil currencyID=nil quality=nil locked=nil isQuestItem=nil questID=nil isActive=nil link=[]
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] LOOT_SLOT slot=3 texture=nil name=nil quantity=nil currencyID=nil quality=nil locked=nil isQuestItem=nil questID=nil isActive=nil link=[]
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] LOOT event=LOOT_CLOSED args=[]
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] EVENT LOOT_CLOSED args=[]
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] LOCATION mapID=1961 mapName=Korthia zone=Korthia subzone= x=0.48574334383011 y=0.41245001554489 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] UNIT token=target exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] TOOLTIP line=1 text=Invasive Mawshroom
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] LOOT numItems=0
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] EVENT CHAT_MSG_LOOT args=[You receive loot: [Mawshroom Stem], Shelinka-Drak'thul, , , Shelinka-Drak'thul, , 0, 0, , 0, 28, Player-1092-06DCE464, 0, false, false, false, false, <table>]
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] LOCATION mapID=1961 mapName=Korthia zone=Korthia subzone= x=0.48574334383011 y=0.41245001554489 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] UNIT token=target exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] TOOLTIP line=1 text=Invasive Mawshroom
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] EVENT CHAT_MSG_LOOT args=[You receive loot: [Anima-Stained Glass Shards]x10, Shelinka-Drak'thul, , , Shelinka-Drak'thul, , 0, 0, , 0, 29, Player-1092-06DCE464, 0, false, false, false, false, <table>]
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] LOCATION mapID=1961 mapName=Korthia zone=Korthia subzone= x=0.48574334383011 y=0.41245001554489 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] UNIT token=target exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] TOOLTIP line=1 text=Invasive Mawshroom
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] SPELL event=UNIT_SPELLCAST_SUCCEEDED unit=player spellID=345526 spellName=Kill Credit to Player Only iconID=136243 castGUID=Cast-3-51824-2222-3577551-345526-C99914C02D
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] SPELL event=UNIT_SPELLCAST_SUCCEEDED extra args=[]
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] EVENT UNIT_SPELLCAST_SUCCEEDED args=[]
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] LOCATION mapID=1961 mapName=Korthia zone=Korthia subzone= x=0.48574334383011 y=0.41245001554489 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] UNIT token=target exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] TOOLTIP line=1 text=Invasive Mawshroom
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] EVENT CHAT_MSG_LOOT args=[You receive loot: [Relic Fragment]x6, Shelinka-Drak'thul, , , Shelinka-Drak'thul, , 0, 0, , 0, 30, Player-1092-06DCE464, 0, false, false, false, false, <table>]
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] LOCATION mapID=1961 mapName=Korthia zone=Korthia subzone= x=0.48574334383011 y=0.41245001554489 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] UNIT token=target exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] TOOLTIP line=1 text=Invasive Mawshroom
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] EVENT CURSOR_CHANGED args=[]
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] LOCATION mapID=1961 mapName=Korthia zone=Korthia subzone= x=0.48574334383011 y=0.41245001554489 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] UNIT token=target exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] TOOLTIP line=1 text=Invasive Mawshroom
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 17:03:21] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 17:03:22] (Debug) Unlocking session to continue scanning for new LOOT_READY events
+[2026-12-28 17:03:23] (InteractionDebug) [INT-D] SESSION_STOPPED
+
+test 4 (looted Invasive Mawshroom (in combat))
+
+[2026-12-28 17:05:24] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 17:05:25] (InteractionDebug) [INT-D] EVENT CURSOR_CHANGED args=[]
+[2026-12-28 17:05:25] (InteractionDebug) [INT-D] LOCATION mapID=1961 mapName=Korthia zone=Korthia subzone=Seeker's Quorum x=0.54752731323242 y=0.55459225177765 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 17:05:25] (InteractionDebug) [INT-D] UNIT token=target exists=true name=Mawsworn Interrogator guid=Creature-0-31959-2222-9865823-177204-F7EB0D88CF parsed=Creature:177204
+[2026-12-28 17:05:25] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:05:25] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:05:25] (InteractionDebug) [INT-D] TOOLTIP line=1 text=<secret>
+[2026-12-28 17:05:25] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 17:05:25] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 17:05:25] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 17:05:25] (InteractionDebug) [INT-D] EVENT CURSOR_CHANGED args=[]
+[2026-12-28 17:05:25] (InteractionDebug) [INT-D] LOCATION mapID=1961 mapName=Korthia zone=Korthia subzone=Seeker's Quorum x=0.54752731323242 y=0.55459225177765 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 17:05:25] (InteractionDebug) [INT-D] UNIT token=target exists=true name=Mawsworn Interrogator guid=Creature-0-31959-2222-9865823-177204-F7EB0D88CF parsed=Creature:177204
+[2026-12-28 17:05:25] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:05:25] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:05:25] (InteractionDebug) [INT-D] TOOLTIP line=1 text=<secret>
+[2026-12-28 17:05:25] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 17:05:25] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 17:05:25] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 17:05:25] (InteractionDebug) [INT-D] SPELL event=UNIT_SPELLCAST_START unit=player spellID=3365 spellName=Opening iconID=134237 castGUID=Cast-3-53546-2222-13588823-3365-DF8C9A996B
+[2026-12-28 17:05:25] (InteractionDebug) [INT-D] SPELL event=UNIT_SPELLCAST_START extra args=[]
+[2026-12-28 17:05:25] (InteractionDebug) [INT-D] EVENT UNIT_SPELLCAST_START args=[]
+[2026-12-28 17:05:25] (InteractionDebug) [INT-D] LOCATION mapID=1961 mapName=Korthia zone=Korthia subzone=Seeker's Quorum x=0.54752731323242 y=0.55459225177765 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 17:05:25] (InteractionDebug) [INT-D] UNIT token=target exists=true name=Mawsworn Interrogator guid=Creature-0-31959-2222-9865823-177204-F7EB0D88CF parsed=Creature:177204
+[2026-12-28 17:05:25] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:05:25] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:05:25] (InteractionDebug) [INT-D] TOOLTIP line=1 text=<secret>
+[2026-12-28 17:05:25] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 17:05:25] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 17:05:25] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 17:05:25] (Debug) Detected relevant spell: 3365 ~ Opening
+[2026-12-28 17:05:25] (Debug) Fishing or opening something
+[2026-12-28 17:05:25] (Debug) Opening detected
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] SPELL event=UNIT_SPELLCAST_SUCCEEDED unit=player spellID=3365 spellName=Opening iconID=134237 castGUID=Cast-3-53546-2222-13588823-3365-DF8C9A996B
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] SPELL event=UNIT_SPELLCAST_SUCCEEDED extra args=[]
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] EVENT UNIT_SPELLCAST_SUCCEEDED args=[]
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] LOCATION mapID=1961 mapName=Korthia zone=Korthia subzone=Seeker's Quorum x=0.54752731323242 y=0.55459225177765 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] UNIT token=target exists=true name=Mawsworn Interrogator guid=Creature-0-31959-2222-9865823-177204-F7EB0D88CF parsed=Creature:177204
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] TOOLTIP line=1 text=<secret>
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 17:05:26] (Debug) OnSpellcastSucceeded triggered with relevant spell 3365
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] SPELL event=UNIT_SPELLCAST_STOP unit=player spellID=3365 spellName=Opening iconID=134237 castGUID=Cast-3-53546-2222-13588823-3365-DF8C9A996B
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] SPELL event=UNIT_SPELLCAST_STOP extra args=[]
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] EVENT UNIT_SPELLCAST_STOP args=[]
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] LOCATION mapID=1961 mapName=Korthia zone=Korthia subzone=Seeker's Quorum x=0.54752731323242 y=0.55459225177765 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] UNIT token=target exists=true name=Mawsworn Interrogator guid=Creature-0-31959-2222-9865823-177204-F7EB0D88CF parsed=Creature:177204
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] TOOLTIP line=1 text=<secret>
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] LOOT event=LOOT_READY args=[true]
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] EVENT LOOT_READY args=[]
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] LOCATION mapID=1961 mapName=Korthia zone=Korthia subzone=Seeker's Quorum x=0.54752731323242 y=0.55459225177765 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] UNIT token=target exists=true name=Mawsworn Interrogator guid=Creature-0-31959-2222-9865823-177204-F7EB0D88CF parsed=Creature:177204
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] TOOLTIP line=1 text=<secret>
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] LOOT numItems=3
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] LOOT_SLOT slot=1 texture=1029027 name=Relic Fragment quantity=12 currencyID=nil quality=2 locked=false isQuestItem=false questID=nil isActive=nil link=[Relic Fragment]
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] LOOT_SOURCE slot=1 source=1 guid=GameObject-0-925-2222-8888400-369332-978543BEF5 parsed=GameObject:369332
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] LOOT_SOURCE slot=1 source=2 guid=6 parsed=6:unknown
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] LOOT_SLOT slot=2 texture=134223 name=Wafting Koricone quantity=8 currencyID=nil quality=2 locked=false isQuestItem=false questID=nil isActive=nil link=[Wafting Koricone]
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] LOOT_SOURCE slot=2 source=1 guid=GameObject-0-925-2222-8888400-369332-978543BEF5 parsed=GameObject:369332
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] LOOT_SOURCE slot=2 source=2 guid=8 parsed=8:unknown
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] LOOT_SLOT slot=3 texture=1003596 name=Pungent Mawshroom Residue quantity=5 currencyID=nil quality=0 locked=false isQuestItem=false questID=nil isActive=nil link=[Pungent Mawshroom Residue]
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] LOOT_SOURCE slot=3 source=1 guid=GameObject-0-925-2222-8888400-369332-978543BEF5 parsed=GameObject:369332
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] LOOT_SOURCE slot=3 source=2 guid=5 parsed=5:unknown
+[2026-12-28 17:05:26] (Debug) LOOT_READY with target: Creature-0-31959-2222-9865823-177204-F7EB0D88CF
+[2026-12-28 17:05:26] (Debug) Locking session for 1 second(s) to prevent duplicate attempts from being counted
+[2026-12-28 17:05:26] (Debug) Opened something
+[2026-12-28 17:05:26] (Debug) Checking NPC guid (1): GameObject-0-925-2222-8888400-369332-978543BEF5
+[2026-12-28 17:05:26] (Debug) NPC ID not on the list of needed NPCs: 369332
+[2026-12-28 17:05:26] (Debug) Map ID not on the list of needed zones: 1961
+[2026-12-28 17:05:26] (Debug) Checking NPC guid (2): GameObject-0-925-2222-8888400-369332-978543BEF5
+[2026-12-28 17:05:26] (Debug) NPC ID not on the list of needed NPCs: 369332
+[2026-12-28 17:05:26] (Debug) Map ID not on the list of needed zones: 1961
+[2026-12-28 17:05:26] (Debug) Checking NPC guid (3): GameObject-0-925-2222-8888400-369332-978543BEF5
+[2026-12-28 17:05:26] (Debug) NPC ID not on the list of needed NPCs: 369332
+[2026-12-28 17:05:26] (Debug) Map ID not on the list of needed zones: 1961
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] LOOT event=LOOT_SLOT_CLEARED args=[3]
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] EVENT LOOT_SLOT_CLEARED args=[]
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] LOCATION mapID=1961 mapName=Korthia zone=Korthia subzone=Seeker's Quorum x=0.54752731323242 y=0.55459225177765 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] UNIT token=target exists=true name=Mawsworn Interrogator guid=Creature-0-31959-2222-9865823-177204-F7EB0D88CF parsed=Creature:177204
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] TOOLTIP line=1 text=<secret>
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] LOOT numItems=3
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] LOOT_SLOT slot=1 texture=1029027 name=Relic Fragment quantity=12 currencyID=nil quality=2 locked=false isQuestItem=false questID=nil isActive=nil link=[Relic Fragment]
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] LOOT_SOURCE slot=1 source=1 guid=GameObject-0-925-2222-8888400-369332-978543BEF5 parsed=GameObject:369332
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] LOOT_SOURCE slot=1 source=2 guid=6 parsed=6:unknown
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] LOOT_SLOT slot=2 texture=134223 name=Wafting Koricone quantity=8 currencyID=nil quality=2 locked=false isQuestItem=false questID=nil isActive=nil link=[Wafting Koricone]
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] LOOT_SOURCE slot=2 source=1 guid=GameObject-0-925-2222-8888400-369332-978543BEF5 parsed=GameObject:369332
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] LOOT_SOURCE slot=2 source=2 guid=8 parsed=8:unknown
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] LOOT_SLOT slot=3 texture=nil name=nil quantity=nil currencyID=nil quality=nil locked=nil isQuestItem=nil questID=nil isActive=nil link=[]
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] LOOT_SOURCE slot=3 source=1 guid=GameObject-0-925-2222-8888400-369332-978543BEF5 parsed=GameObject:369332
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] LOOT_SOURCE slot=3 source=2 guid=5 parsed=5:unknown
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] LOOT event=LOOT_SLOT_CLEARED args=[3]
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] EVENT LOOT_SLOT_CLEARED args=[]
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] LOCATION mapID=1961 mapName=Korthia zone=Korthia subzone=Seeker's Quorum x=0.54752731323242 y=0.55459225177765 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] UNIT token=target exists=true name=Mawsworn Interrogator guid=Creature-0-31959-2222-9865823-177204-F7EB0D88CF parsed=Creature:177204
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] TOOLTIP line=1 text=<secret>
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] LOOT numItems=3
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] LOOT_SLOT slot=1 texture=1029027 name=Relic Fragment quantity=12 currencyID=nil quality=2 locked=false isQuestItem=false questID=nil isActive=nil link=[Relic Fragment]
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] LOOT_SOURCE slot=1 source=1 guid=GameObject-0-925-2222-8888400-369332-978543BEF5 parsed=GameObject:369332
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] LOOT_SOURCE slot=1 source=2 guid=6 parsed=6:unknown
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] LOOT_SLOT slot=2 texture=134223 name=Wafting Koricone quantity=8 currencyID=nil quality=2 locked=false isQuestItem=false questID=nil isActive=nil link=[Wafting Koricone]
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] LOOT_SOURCE slot=2 source=1 guid=GameObject-0-925-2222-8888400-369332-978543BEF5 parsed=GameObject:369332
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] LOOT_SOURCE slot=2 source=2 guid=8 parsed=8:unknown
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] LOOT_SLOT slot=3 texture=nil name=nil quantity=nil currencyID=nil quality=nil locked=nil isQuestItem=nil questID=nil isActive=nil link=[]
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] LOOT event=LOOT_SLOT_CLEARED args=[2]
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] EVENT LOOT_SLOT_CLEARED args=[]
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] LOCATION mapID=1961 mapName=Korthia zone=Korthia subzone=Seeker's Quorum x=0.54752731323242 y=0.55459225177765 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] UNIT token=target exists=true name=Mawsworn Interrogator guid=Creature-0-31959-2222-9865823-177204-F7EB0D88CF parsed=Creature:177204
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] TOOLTIP line=1 text=<secret>
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] LOOT numItems=3
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] LOOT_SLOT slot=1 texture=1029027 name=Relic Fragment quantity=12 currencyID=nil quality=2 locked=false isQuestItem=false questID=nil isActive=nil link=[Relic Fragment]
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] LOOT_SOURCE slot=1 source=1 guid=GameObject-0-925-2222-8888400-369332-978543BEF5 parsed=GameObject:369332
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] LOOT_SOURCE slot=1 source=2 guid=6 parsed=6:unknown
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] LOOT_SLOT slot=2 texture=nil name=nil quantity=nil currencyID=nil quality=nil locked=nil isQuestItem=nil questID=nil isActive=nil link=[]
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] LOOT_SOURCE slot=2 source=1 guid=GameObject-0-925-2222-8888400-369332-978543BEF5 parsed=GameObject:369332
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] LOOT_SOURCE slot=2 source=2 guid=8 parsed=8:unknown
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] LOOT_SLOT slot=3 texture=nil name=nil quantity=nil currencyID=nil quality=nil locked=nil isQuestItem=nil questID=nil isActive=nil link=[]
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] LOOT event=LOOT_SLOT_CLEARED args=[2]
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] EVENT LOOT_SLOT_CLEARED args=[]
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] LOCATION mapID=1961 mapName=Korthia zone=Korthia subzone=Seeker's Quorum x=0.54752731323242 y=0.55459225177765 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] UNIT token=target exists=true name=Mawsworn Interrogator guid=Creature-0-31959-2222-9865823-177204-F7EB0D88CF parsed=Creature:177204
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] TOOLTIP line=1 text=<secret>
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] LOOT numItems=3
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] LOOT_SLOT slot=1 texture=1029027 name=Relic Fragment quantity=12 currencyID=nil quality=2 locked=false isQuestItem=false questID=nil isActive=nil link=[Relic Fragment]
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] LOOT_SOURCE slot=1 source=1 guid=GameObject-0-925-2222-8888400-369332-978543BEF5 parsed=GameObject:369332
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] LOOT_SOURCE slot=1 source=2 guid=6 parsed=6:unknown
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] LOOT_SLOT slot=2 texture=nil name=nil quantity=nil currencyID=nil quality=nil locked=nil isQuestItem=nil questID=nil isActive=nil link=[]
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] LOOT_SLOT slot=3 texture=nil name=nil quantity=nil currencyID=nil quality=nil locked=nil isQuestItem=nil questID=nil isActive=nil link=[]
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] LOOT event=LOOT_SLOT_CLEARED args=[1]
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] EVENT LOOT_SLOT_CLEARED args=[]
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] LOCATION mapID=1961 mapName=Korthia zone=Korthia subzone=Seeker's Quorum x=0.54752731323242 y=0.55459225177765 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] UNIT token=target exists=true name=Mawsworn Interrogator guid=Creature-0-31959-2222-9865823-177204-F7EB0D88CF parsed=Creature:177204
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] TOOLTIP line=1 text=<secret>
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] LOOT numItems=3
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] LOOT_SLOT slot=1 texture=nil name=nil quantity=nil currencyID=nil quality=nil locked=nil isQuestItem=nil questID=nil isActive=nil link=[]
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] LOOT_SOURCE slot=1 source=1 guid=GameObject-0-925-2222-8888400-369332-978543BEF5 parsed=GameObject:369332
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] LOOT_SOURCE slot=1 source=2 guid=6 parsed=6:unknown
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] LOOT_SLOT slot=2 texture=nil name=nil quantity=nil currencyID=nil quality=nil locked=nil isQuestItem=nil questID=nil isActive=nil link=[]
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] LOOT_SLOT slot=3 texture=nil name=nil quantity=nil currencyID=nil quality=nil locked=nil isQuestItem=nil questID=nil isActive=nil link=[]
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] LOOT event=LOOT_CLOSED args=[]
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] EVENT LOOT_CLOSED args=[]
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] LOCATION mapID=1961 mapName=Korthia zone=Korthia subzone=Seeker's Quorum x=0.54752731323242 y=0.55459225177765 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] UNIT token=target exists=true name=Mawsworn Interrogator guid=Creature-0-31959-2222-9865823-177204-F7EB0D88CF parsed=Creature:177204
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] TOOLTIP line=1 text=<secret>
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] LOOT numItems=3
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] LOOT_SLOT slot=1 texture=nil name=nil quantity=nil currencyID=nil quality=nil locked=nil isQuestItem=nil questID=nil isActive=nil link=[]
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] LOOT_SLOT slot=2 texture=nil name=nil quantity=nil currencyID=nil quality=nil locked=nil isQuestItem=nil questID=nil isActive=nil link=[]
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] LOOT_SLOT slot=3 texture=nil name=nil quantity=nil currencyID=nil quality=nil locked=nil isQuestItem=nil questID=nil isActive=nil link=[]
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] LOOT event=LOOT_CLOSED args=[]
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] EVENT LOOT_CLOSED args=[]
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] LOCATION mapID=1961 mapName=Korthia zone=Korthia subzone=Seeker's Quorum x=0.54752731323242 y=0.55459225177765 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] UNIT token=target exists=true name=Mawsworn Interrogator guid=Creature-0-31959-2222-9865823-177204-F7EB0D88CF parsed=Creature:177204
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] TOOLTIP line=1 text=<secret>
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] LOOT numItems=0
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] EVENT CHAT_MSG_LOOT args=[You receive loot: [Pungent Mawshroom Residue]x5, Shelinka-Drak'thul, , , Shelinka-Drak'thul, , 0, 0, , 0, 33, Player-1092-06DCE464, 0, false, false, false, false, <table>]
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] LOCATION mapID=1961 mapName=Korthia zone=Korthia subzone=Seeker's Quorum x=0.54752731323242 y=0.55459225177765 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] UNIT token=target exists=true name=Mawsworn Interrogator guid=Creature-0-31959-2222-9865823-177204-F7EB0D88CF parsed=Creature:177204
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] TOOLTIP line=1 text=<secret>
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] EVENT CHAT_MSG_LOOT args=[You receive loot: [Wafting Koricone]x8, Shelinka-Drak'thul, , , Shelinka-Drak'thul, , 0, 0, , 0, 34, Player-1092-06DCE464, 0, false, false, false, false, <table>]
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] LOCATION mapID=1961 mapName=Korthia zone=Korthia subzone=Seeker's Quorum x=0.54752731323242 y=0.55459225177765 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] UNIT token=target exists=true name=Mawsworn Interrogator guid=Creature-0-31959-2222-9865823-177204-F7EB0D88CF parsed=Creature:177204
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] TOOLTIP line=1 text=<secret>
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] SPELL event=UNIT_SPELLCAST_SUCCEEDED unit=player spellID=345526 spellName=Kill Credit to Player Only iconID=136243 castGUID=Cast-3-48410-2222-16170671-345526-711EB477D2
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] SPELL event=UNIT_SPELLCAST_SUCCEEDED extra args=[]
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] EVENT UNIT_SPELLCAST_SUCCEEDED args=[]
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] LOCATION mapID=1961 mapName=Korthia zone=Korthia subzone=Seeker's Quorum x=0.54752731323242 y=0.55459225177765 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] UNIT token=target exists=true name=Mawsworn Interrogator guid=Creature-0-31959-2222-9865823-177204-F7EB0D88CF parsed=Creature:177204
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] TOOLTIP line=1 text=<secret>
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] EVENT CHAT_MSG_LOOT args=[You receive loot: [Relic Fragment]x12, Shelinka-Drak'thul, , , Shelinka-Drak'thul, , 0, 0, , 0, 35, Player-1092-06DCE464, 0, false, false, false, false, <table>]
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] LOCATION mapID=1961 mapName=Korthia zone=Korthia subzone=Seeker's Quorum x=0.54752731323242 y=0.55459225177765 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] UNIT token=target exists=true name=Mawsworn Interrogator guid=Creature-0-31959-2222-9865823-177204-F7EB0D88CF parsed=Creature:177204
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] TOOLTIP line=1 text=<secret>
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] EVENT CURSOR_CHANGED args=[]
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] LOCATION mapID=1961 mapName=Korthia zone=Korthia subzone=Seeker's Quorum x=0.54752731323242 y=0.55459225177765 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] UNIT token=target exists=true name=Mawsworn Interrogator guid=Creature-0-31959-2222-9865823-177204-F7EB0D88CF parsed=Creature:177204
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] TOOLTIP line=1 text=<secret>
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 17:05:26] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 17:05:27] (Debug) Unlocking session to continue scanning for new LOOT_READY events
+[2026-12-28 17:05:27] (InteractionDebug) [INT-D] SESSION_STOPPED
+
+test 5 (looted Gilded Plum Chest)
+
+
+[2026-12-28 17:15:31] (InteractionDebug) [INT-D] SESSION_STARTED; interact with a world object, then run /rarity int-d again and /rarity dump
+[2026-12-28 17:15:32] (Debug) Building statistics table (PLAYER_REGEN_ENABLED 3)
+[2026-12-28 17:15:32] (InteractionDebug) [INT-D] EVENT CURSOR_CHANGED args=[]
+[2026-12-28 17:15:32] (InteractionDebug) [INT-D] LOCATION mapID=1525 mapName=Revendreth zone=Revendreth subzone=Edge of Sin x=0.75454008579254 y=0.5580245256424 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 17:15:32] (InteractionDebug) [INT-D] UNIT token=target exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:15:32] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:15:32] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:15:32] (InteractionDebug) [INT-D] TOOLTIP line=1 text=nil
+[2026-12-28 17:15:32] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 17:15:32] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 17:15:32] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 17:15:33] (InteractionDebug) [INT-D] EVENT CURSOR_CHANGED args=[]
+[2026-12-28 17:15:33] (InteractionDebug) [INT-D] LOCATION mapID=1525 mapName=Revendreth zone=Revendreth subzone=Edge of Sin x=0.75454008579254 y=0.5580245256424 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 17:15:33] (InteractionDebug) [INT-D] UNIT token=target exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:15:33] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:15:33] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:15:33] (InteractionDebug) [INT-D] TOOLTIP line=1 text=Gilded Plum Chest
+[2026-12-28 17:15:33] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 17:15:33] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 17:15:33] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 17:15:33] (InteractionDebug) [INT-D] EVENT CURSOR_CHANGED args=[]
+[2026-12-28 17:15:33] (InteractionDebug) [INT-D] LOCATION mapID=1525 mapName=Revendreth zone=Revendreth subzone=Edge of Sin x=0.75454008579254 y=0.5580245256424 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 17:15:33] (InteractionDebug) [INT-D] UNIT token=target exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:15:33] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:15:33] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:15:33] (InteractionDebug) [INT-D] TOOLTIP line=1 text=Gilded Plum Chest
+[2026-12-28 17:15:33] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 17:15:33] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 17:15:33] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 17:15:33] (InteractionDebug) [INT-D] SPELL event=UNIT_SPELLCAST_START unit=player spellID=6478 spellName=Opening iconID=132950 castGUID=Cast-3-55983-2222-8329700-6478-E84FDB76E4
+[2026-12-28 17:15:33] (InteractionDebug) [INT-D] SPELL event=UNIT_SPELLCAST_START extra args=[]
+[2026-12-28 17:15:33] (InteractionDebug) [INT-D] EVENT UNIT_SPELLCAST_START args=[]
+[2026-12-28 17:15:33] (InteractionDebug) [INT-D] LOCATION mapID=1525 mapName=Revendreth zone=Revendreth subzone=Edge of Sin x=0.75454008579254 y=0.5580245256424 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 17:15:33] (InteractionDebug) [INT-D] UNIT token=target exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:15:33] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:15:33] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:15:33] (InteractionDebug) [INT-D] TOOLTIP line=1 text=Gilded Plum Chest
+[2026-12-28 17:15:33] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 17:15:33] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 17:15:33] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 17:15:33] (Debug) Detected relevant spell: 6478 ~ Opening
+[2026-12-28 17:15:33] (Debug) Fishing or opening something
+[2026-12-28 17:15:33] (Debug) Opening detected
+[2026-12-28 17:15:33] (Debug) Getting world target Gilded Plum Chest
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] SPELL event=UNIT_SPELLCAST_SUCCEEDED unit=player spellID=6478 spellName=Opening iconID=132950 castGUID=Cast-3-55983-2222-8329700-6478-E84FDB76E4
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] SPELL event=UNIT_SPELLCAST_SUCCEEDED extra args=[]
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] EVENT UNIT_SPELLCAST_SUCCEEDED args=[]
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] LOCATION mapID=1525 mapName=Revendreth zone=Revendreth subzone=Edge of Sin x=0.75454008579254 y=0.5580245256424 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] UNIT token=target exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] TOOLTIP line=1 text=Gilded Plum Chest
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 17:15:34] (Debug) OnSpellcastSucceeded triggered with relevant spell 6478
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] SPELL event=UNIT_SPELLCAST_STOP unit=player spellID=6478 spellName=Opening iconID=132950 castGUID=Cast-3-55983-2222-8329700-6478-E84FDB76E4
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] SPELL event=UNIT_SPELLCAST_STOP extra args=[]
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] EVENT UNIT_SPELLCAST_STOP args=[]
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] LOCATION mapID=1525 mapName=Revendreth zone=Revendreth subzone=Edge of Sin x=0.75454008579254 y=0.5580245256424 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] UNIT token=target exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] TOOLTIP line=1 text=Gilded Plum Chest
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 17:15:34] (Debug) Getting world target Gilded Plum Chest
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] LOOT event=LOOT_READY args=[true]
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] EVENT LOOT_READY args=[]
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] LOCATION mapID=1525 mapName=Revendreth zone=Revendreth subzone=Edge of Sin x=0.75454008579254 y=0.5580245256424 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] UNIT token=target exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] TOOLTIP line=1 text=Gilded Plum Chest
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] LOOT numItems=2
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] LOOT_SLOT slot=1 texture=1769066 name=Tantalizingly Large Golden Plum quantity=1 currencyID=nil quality=0 locked=false isQuestItem=false questID=nil isActive=nil link=[Tantalizingly Large Golden Plum]
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] LOOT_SOURCE slot=1 source=1 guid=GameObject-0-11896-2222-2727324-349796-707E02C6F0 parsed=GameObject:349796
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] LOOT_SOURCE slot=1 source=2 guid=1 parsed=1:unknown
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] LOOT_SLOT slot=2 texture=1033174 name=Counterfeit Ruby Brooch quantity=4 currencyID=nil quality=2 locked=false isQuestItem=false questID=nil isActive=nil link=[Counterfeit Ruby Brooch]
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] LOOT_SOURCE slot=2 source=1 guid=GameObject-0-11896-2222-2727324-349796-707E02C6F0 parsed=GameObject:349796
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] LOOT_SOURCE slot=2 source=2 guid=4 parsed=4:unknown
+[2026-12-28 17:15:34] (Debug) LOOT_READY with target: N/A
+[2026-12-28 17:15:34] (Debug) Locking session for 1 second(s) to prevent duplicate attempts from being counted
+[2026-12-28 17:15:34] (Debug) Opened something
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] LOOT event=LOOT_SLOT_CLEARED args=[2]
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] EVENT LOOT_SLOT_CLEARED args=[]
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] LOCATION mapID=1525 mapName=Revendreth zone=Revendreth subzone=Edge of Sin x=0.75454008579254 y=0.5580245256424 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] UNIT token=target exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] TOOLTIP line=1 text=Gilded Plum Chest
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] LOOT numItems=2
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] LOOT_SLOT slot=1 texture=1769066 name=Tantalizingly Large Golden Plum quantity=1 currencyID=nil quality=0 locked=false isQuestItem=false questID=nil isActive=nil link=[Tantalizingly Large Golden Plum]
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] LOOT_SOURCE slot=1 source=1 guid=GameObject-0-11896-2222-2727324-349796-707E02C6F0 parsed=GameObject:349796
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] LOOT_SOURCE slot=1 source=2 guid=1 parsed=1:unknown
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] LOOT_SLOT slot=2 texture=nil name=nil quantity=nil currencyID=nil quality=nil locked=nil isQuestItem=nil questID=nil isActive=nil link=[]
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] LOOT_SOURCE slot=2 source=1 guid=GameObject-0-11896-2222-2727324-349796-707E02C6F0 parsed=GameObject:349796
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] LOOT_SOURCE slot=2 source=2 guid=4 parsed=4:unknown
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] LOOT event=LOOT_SLOT_CLEARED args=[2]
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] EVENT LOOT_SLOT_CLEARED args=[]
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] LOCATION mapID=1525 mapName=Revendreth zone=Revendreth subzone=Edge of Sin x=0.75454008579254 y=0.5580245256424 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] UNIT token=target exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] TOOLTIP line=1 text=Gilded Plum Chest
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] LOOT numItems=2
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] LOOT_SLOT slot=1 texture=1769066 name=Tantalizingly Large Golden Plum quantity=1 currencyID=nil quality=0 locked=false isQuestItem=false questID=nil isActive=nil link=[Tantalizingly Large Golden Plum]
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] LOOT_SOURCE slot=1 source=1 guid=GameObject-0-11896-2222-2727324-349796-707E02C6F0 parsed=GameObject:349796
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] LOOT_SOURCE slot=1 source=2 guid=1 parsed=1:unknown
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] LOOT_SLOT slot=2 texture=nil name=nil quantity=nil currencyID=nil quality=nil locked=nil isQuestItem=nil questID=nil isActive=nil link=[]
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] LOOT event=LOOT_SLOT_CLEARED args=[1]
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] EVENT LOOT_SLOT_CLEARED args=[]
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] LOCATION mapID=1525 mapName=Revendreth zone=Revendreth subzone=Edge of Sin x=0.75454008579254 y=0.5580245256424 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] UNIT token=target exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] TOOLTIP line=1 text=Gilded Plum Chest
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] LOOT numItems=2
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] LOOT_SLOT slot=1 texture=nil name=nil quantity=nil currencyID=nil quality=nil locked=nil isQuestItem=nil questID=nil isActive=nil link=[]
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] LOOT_SOURCE slot=1 source=1 guid=GameObject-0-11896-2222-2727324-349796-707E02C6F0 parsed=GameObject:349796
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] LOOT_SOURCE slot=1 source=2 guid=1 parsed=1:unknown
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] LOOT_SLOT slot=2 texture=nil name=nil quantity=nil currencyID=nil quality=nil locked=nil isQuestItem=nil questID=nil isActive=nil link=[]
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] LOOT event=LOOT_CLOSED args=[]
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] EVENT LOOT_CLOSED args=[]
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] LOCATION mapID=1525 mapName=Revendreth zone=Revendreth subzone=Edge of Sin x=0.75454008579254 y=0.5580245256424 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] UNIT token=target exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] TOOLTIP line=1 text=Gilded Plum Chest
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] LOOT numItems=2
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] LOOT_SLOT slot=1 texture=nil name=nil quantity=nil currencyID=nil quality=nil locked=nil isQuestItem=nil questID=nil isActive=nil link=[]
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] LOOT_SLOT slot=2 texture=nil name=nil quantity=nil currencyID=nil quality=nil locked=nil isQuestItem=nil questID=nil isActive=nil link=[]
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] LOOT event=LOOT_CLOSED args=[]
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] EVENT LOOT_CLOSED args=[]
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] LOCATION mapID=1525 mapName=Revendreth zone=Revendreth subzone=Edge of Sin x=0.75454008579254 y=0.5580245256424 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] UNIT token=target exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] TOOLTIP line=1 text=Gilded Plum Chest
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] LOOT numItems=0
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] EVENT CHAT_MSG_LOOT args=[You receive loot: [Counterfeit Ruby Brooch]x4, Shelinka-Drak'thul, , , Shelinka-Drak'thul, , 0, 0, , 0, 68, Player-1092-06DCE464, 0, false, false, false, false, <table>]
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] LOCATION mapID=1525 mapName=Revendreth zone=Revendreth subzone=Edge of Sin x=0.75454008579254 y=0.5580245256424 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] UNIT token=target exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] TOOLTIP line=1 text=Gilded Plum Chest
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] SPELL event=UNIT_SPELLCAST_SUCCEEDED unit=player spellID=345526 spellName=Kill Credit to Player Only iconID=136243 castGUID=Cast-3-26443-2222-12111363-345526-A9AE1C2B1C
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] SPELL event=UNIT_SPELLCAST_SUCCEEDED extra args=[]
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] EVENT UNIT_SPELLCAST_SUCCEEDED args=[]
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] LOCATION mapID=1525 mapName=Revendreth zone=Revendreth subzone=Edge of Sin x=0.75454008579254 y=0.5580245256424 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] UNIT token=target exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] TOOLTIP line=1 text=Gilded Plum Chest
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] SPELL event=UNIT_SPELLCAST_SUCCEEDED unit=player spellID=328891 spellName=A Gilded Perspective iconID=1769066 castGUID=Cast-4-7677-2222-9100293-328891-239F5DD1D7
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] SPELL event=UNIT_SPELLCAST_SUCCEEDED extra args=[]
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] EVENT UNIT_SPELLCAST_SUCCEEDED args=[]
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] LOCATION mapID=1525 mapName=Revendreth zone=Revendreth subzone=Edge of Sin x=0.75454008579254 y=0.5580245256424 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] UNIT token=target exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] TOOLTIP line=1 text=Gilded Plum Chest
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] EVENT CHAT_MSG_LOOT args=[You receive loot: [Tantalizingly Large Golden Plum], Shelinka-Drak'thul, , , Shelinka-Drak'thul, , 0, 0, , 0, 69, Player-1092-06DCE464, 0, false, false, false, false, <table>]
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] LOCATION mapID=1525 mapName=Revendreth zone=Revendreth subzone=Edge of Sin x=0.75454008579254 y=0.5580245256424 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] UNIT token=target exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] TOOLTIP line=1 text=Gilded Plum Chest
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 17:15:34] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 17:15:34] (Debug) Building statistics table (PLAYER_REGEN_ENABLED 4)
+[2026-12-28 17:15:35] (Debug) Unlocking session to continue scanning for new LOOT_READY events
+[2026-12-28 17:15:35] (InteractionDebug) [INT-D] SESSION_STOPPED
+
+
+test 6 (looted Filcher's Prize)
+
+
+
+[2026-12-28 17:21:07] (InteractionDebug) [INT-D] SESSION_STARTED; interact with a world object, then run /rarity int-d again and /rarity dump
+[2026-12-28 17:21:08] (InteractionDebug) [INT-D] EVENT CURSOR_CHANGED args=[]
+[2026-12-28 17:21:08] (InteractionDebug) [INT-D] LOCATION mapID=1525 mapName=Revendreth zone=Revendreth subzone=Pridefall Hamlet x=0.6422398686409 y=0.72787177562714 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 17:21:08] (InteractionDebug) [INT-D] UNIT token=target exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:21:08] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:21:08] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:21:08] (InteractionDebug) [INT-D] TOOLTIP line=1 text=Filcher's Prize
+[2026-12-28 17:21:08] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 17:21:08] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 17:21:08] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 17:21:08] (InteractionDebug) [INT-D] EVENT CURSOR_CHANGED args=[]
+[2026-12-28 17:21:08] (InteractionDebug) [INT-D] LOCATION mapID=1525 mapName=Revendreth zone=Revendreth subzone=Pridefall Hamlet x=0.6422398686409 y=0.72787177562714 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 17:21:08] (InteractionDebug) [INT-D] UNIT token=target exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:21:08] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:21:08] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:21:08] (InteractionDebug) [INT-D] TOOLTIP line=1 text=Filcher's Prize
+[2026-12-28 17:21:08] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 17:21:08] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 17:21:08] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 17:21:08] (InteractionDebug) [INT-D] SPELL event=UNIT_SPELLCAST_START unit=player spellID=6478 spellName=Opening iconID=132950 castGUID=Cast-3-61820-2222-11144999-6478-6EDF60E176
+[2026-12-28 17:21:08] (InteractionDebug) [INT-D] SPELL event=UNIT_SPELLCAST_START extra args=[]
+[2026-12-28 17:21:08] (InteractionDebug) [INT-D] EVENT UNIT_SPELLCAST_START args=[]
+[2026-12-28 17:21:08] (InteractionDebug) [INT-D] LOCATION mapID=1525 mapName=Revendreth zone=Revendreth subzone=Pridefall Hamlet x=0.6422398686409 y=0.72787177562714 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 17:21:08] (InteractionDebug) [INT-D] UNIT token=target exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:21:08] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:21:08] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:21:08] (InteractionDebug) [INT-D] TOOLTIP line=1 text=Filcher's Prize
+[2026-12-28 17:21:08] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 17:21:08] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 17:21:08] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 17:21:08] (Debug) Detected relevant spell: 6478 ~ Opening
+[2026-12-28 17:21:08] (Debug) Fishing or opening something
+[2026-12-28 17:21:08] (Debug) Opening detected
+[2026-12-28 17:21:08] (Debug) Getting world target Filcher's Prize
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] SPELL event=UNIT_SPELLCAST_SUCCEEDED unit=player spellID=6478 spellName=Opening iconID=132950 castGUID=Cast-3-61820-2222-11144999-6478-6EDF60E176
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] SPELL event=UNIT_SPELLCAST_SUCCEEDED extra args=[]
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] EVENT UNIT_SPELLCAST_SUCCEEDED args=[]
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] LOCATION mapID=1525 mapName=Revendreth zone=Revendreth subzone=Pridefall Hamlet x=0.6422398686409 y=0.72787177562714 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] UNIT token=target exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] TOOLTIP line=1 text=Filcher's Prize
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 17:21:09] (Debug) OnSpellcastSucceeded triggered with relevant spell 6478
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] SPELL event=UNIT_SPELLCAST_STOP unit=player spellID=6478 spellName=Opening iconID=132950 castGUID=Cast-3-61820-2222-11144999-6478-6EDF60E176
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] SPELL event=UNIT_SPELLCAST_STOP extra args=[]
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] EVENT UNIT_SPELLCAST_STOP args=[]
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] LOCATION mapID=1525 mapName=Revendreth zone=Revendreth subzone=Pridefall Hamlet x=0.6422398686409 y=0.72787177562714 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] UNIT token=target exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] TOOLTIP line=1 text=Filcher's Prize
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 17:21:09] (Debug) Getting world target Filcher's Prize
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] LOOT event=LOOT_READY args=[true]
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] EVENT LOOT_READY args=[]
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] LOCATION mapID=1525 mapName=Revendreth zone=Revendreth subzone=Pridefall Hamlet x=0.6422398686409 y=0.72787177562714 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] UNIT token=target exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] TOOLTIP line=1 text=Filcher's Prize
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] LOOT numItems=3
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] LOOT_SLOT slot=1 texture=613397 name=Orb of Burgeoning Ambition quantity=1 currencyID=nil quality=3 locked=false isQuestItem=false questID=nil isActive=nil link=[Orb of Burgeoning Ambition]
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] LOOT_SOURCE slot=1 source=1 guid=GameObject-0-5964-2222-8617640-349792-F789F6A62F parsed=GameObject:349792
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] LOOT_SOURCE slot=1 source=2 guid=1 parsed=1:unknown
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] LOOT_SLOT slot=2 texture=133250 name=Infused Ruby quantity=5 currencyID=1820 quality=1 locked=false isQuestItem=false questID=nil isActive=nil link=[Infused Ruby]
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] LOOT_SOURCE slot=2 source=1 guid=GameObject-0-5964-2222-8617640-349792-F789F6A62F parsed=GameObject:349792
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] LOOT_SOURCE slot=2 source=2 guid=5 parsed=5:unknown
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] LOOT_SLOT slot=3 texture=132788 name=Concealed Sinvyr Flask quantity=4 currencyID=nil quality=2 locked=false isQuestItem=false questID=nil isActive=nil link=[Concealed Sinvyr Flask]
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] LOOT_SOURCE slot=3 source=1 guid=GameObject-0-5964-2222-8617640-349792-F789F6A62F parsed=GameObject:349792
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] LOOT_SOURCE slot=3 source=2 guid=4 parsed=4:unknown
+[2026-12-28 17:21:09] (Debug) LOOT_READY with target: N/A
+[2026-12-28 17:21:09] (Debug) Locking session for 1 second(s) to prevent duplicate attempts from being counted
+[2026-12-28 17:21:09] (Debug) Opened something
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] LOOT event=LOOT_SLOT_CLEARED args=[3]
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] EVENT LOOT_SLOT_CLEARED args=[]
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] LOCATION mapID=1525 mapName=Revendreth zone=Revendreth subzone=Pridefall Hamlet x=0.6422398686409 y=0.72787177562714 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] UNIT token=target exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] TOOLTIP line=1 text=Filcher's Prize
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] LOOT numItems=3
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] LOOT_SLOT slot=1 texture=613397 name=Orb of Burgeoning Ambition quantity=1 currencyID=nil quality=3 locked=false isQuestItem=false questID=nil isActive=nil link=[Orb of Burgeoning Ambition]
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] LOOT_SOURCE slot=1 source=1 guid=GameObject-0-5964-2222-8617640-349792-F789F6A62F parsed=GameObject:349792
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] LOOT_SOURCE slot=1 source=2 guid=1 parsed=1:unknown
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] LOOT_SLOT slot=2 texture=133250 name=Infused Ruby quantity=5 currencyID=1820 quality=1 locked=false isQuestItem=false questID=nil isActive=nil link=[Infused Ruby]
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] LOOT_SOURCE slot=2 source=1 guid=GameObject-0-5964-2222-8617640-349792-F789F6A62F parsed=GameObject:349792
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] LOOT_SOURCE slot=2 source=2 guid=5 parsed=5:unknown
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] LOOT_SLOT slot=3 texture=nil name=nil quantity=nil currencyID=nil quality=nil locked=nil isQuestItem=nil questID=nil isActive=nil link=[]
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] LOOT_SOURCE slot=3 source=1 guid=GameObject-0-5964-2222-8617640-349792-F789F6A62F parsed=GameObject:349792
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] LOOT_SOURCE slot=3 source=2 guid=4 parsed=4:unknown
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] LOOT event=LOOT_SLOT_CLEARED args=[3]
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] EVENT LOOT_SLOT_CLEARED args=[]
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] LOCATION mapID=1525 mapName=Revendreth zone=Revendreth subzone=Pridefall Hamlet x=0.6422398686409 y=0.72787177562714 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] UNIT token=target exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] TOOLTIP line=1 text=Filcher's Prize
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] LOOT numItems=3
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] LOOT_SLOT slot=1 texture=613397 name=Orb of Burgeoning Ambition quantity=1 currencyID=nil quality=3 locked=false isQuestItem=false questID=nil isActive=nil link=[Orb of Burgeoning Ambition]
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] LOOT_SOURCE slot=1 source=1 guid=GameObject-0-5964-2222-8617640-349792-F789F6A62F parsed=GameObject:349792
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] LOOT_SOURCE slot=1 source=2 guid=1 parsed=1:unknown
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] LOOT_SLOT slot=2 texture=133250 name=Infused Ruby quantity=5 currencyID=1820 quality=1 locked=false isQuestItem=false questID=nil isActive=nil link=[Infused Ruby]
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] LOOT_SOURCE slot=2 source=1 guid=GameObject-0-5964-2222-8617640-349792-F789F6A62F parsed=GameObject:349792
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] LOOT_SOURCE slot=2 source=2 guid=5 parsed=5:unknown
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] LOOT_SLOT slot=3 texture=nil name=nil quantity=nil currencyID=nil quality=nil locked=nil isQuestItem=nil questID=nil isActive=nil link=[]
+[2026-12-28 17:21:09] (Debug) Currency updated (CURRENCY_DISPLAY_UPDATE)
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] LOOT event=LOOT_SLOT_CLEARED args=[2]
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] EVENT LOOT_SLOT_CLEARED args=[]
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] LOCATION mapID=1525 mapName=Revendreth zone=Revendreth subzone=Pridefall Hamlet x=0.6422398686409 y=0.72787177562714 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] UNIT token=target exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] TOOLTIP line=1 text=Filcher's Prize
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] LOOT numItems=3
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] LOOT_SLOT slot=1 texture=613397 name=Orb of Burgeoning Ambition quantity=1 currencyID=nil quality=3 locked=false isQuestItem=false questID=nil isActive=nil link=[Orb of Burgeoning Ambition]
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] LOOT_SOURCE slot=1 source=1 guid=GameObject-0-5964-2222-8617640-349792-F789F6A62F parsed=GameObject:349792
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] LOOT_SOURCE slot=1 source=2 guid=1 parsed=1:unknown
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] LOOT_SLOT slot=2 texture=nil name=nil quantity=nil currencyID=nil quality=nil locked=nil isQuestItem=nil questID=nil isActive=nil link=[]
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] LOOT_SOURCE slot=2 source=1 guid=GameObject-0-5964-2222-8617640-349792-F789F6A62F parsed=GameObject:349792
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] LOOT_SOURCE slot=2 source=2 guid=5 parsed=5:unknown
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] LOOT_SLOT slot=3 texture=nil name=nil quantity=nil currencyID=nil quality=nil locked=nil isQuestItem=nil questID=nil isActive=nil link=[]
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] LOOT event=LOOT_SLOT_CLEARED args=[2]
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] EVENT LOOT_SLOT_CLEARED args=[]
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] LOCATION mapID=1525 mapName=Revendreth zone=Revendreth subzone=Pridefall Hamlet x=0.6422398686409 y=0.72787177562714 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] UNIT token=target exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] TOOLTIP line=1 text=Filcher's Prize
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] LOOT numItems=3
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] LOOT_SLOT slot=1 texture=613397 name=Orb of Burgeoning Ambition quantity=1 currencyID=nil quality=3 locked=false isQuestItem=false questID=nil isActive=nil link=[Orb of Burgeoning Ambition]
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] LOOT_SOURCE slot=1 source=1 guid=GameObject-0-5964-2222-8617640-349792-F789F6A62F parsed=GameObject:349792
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] LOOT_SOURCE slot=1 source=2 guid=1 parsed=1:unknown
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] LOOT_SLOT slot=2 texture=nil name=nil quantity=nil currencyID=nil quality=nil locked=nil isQuestItem=nil questID=nil isActive=nil link=[]
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] LOOT_SLOT slot=3 texture=nil name=nil quantity=nil currencyID=nil quality=nil locked=nil isQuestItem=nil questID=nil isActive=nil link=[]
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] LOOT event=LOOT_SLOT_CLEARED args=[1]
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] EVENT LOOT_SLOT_CLEARED args=[]
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] LOCATION mapID=1525 mapName=Revendreth zone=Revendreth subzone=Pridefall Hamlet x=0.6422398686409 y=0.72787177562714 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] UNIT token=target exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] TOOLTIP line=1 text=Filcher's Prize
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] LOOT numItems=3
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] LOOT_SLOT slot=1 texture=nil name=nil quantity=nil currencyID=nil quality=nil locked=nil isQuestItem=nil questID=nil isActive=nil link=[]
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] LOOT_SOURCE slot=1 source=1 guid=GameObject-0-5964-2222-8617640-349792-F789F6A62F parsed=GameObject:349792
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] LOOT_SOURCE slot=1 source=2 guid=1 parsed=1:unknown
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] LOOT_SLOT slot=2 texture=nil name=nil quantity=nil currencyID=nil quality=nil locked=nil isQuestItem=nil questID=nil isActive=nil link=[]
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] LOOT_SLOT slot=3 texture=nil name=nil quantity=nil currencyID=nil quality=nil locked=nil isQuestItem=nil questID=nil isActive=nil link=[]
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] LOOT event=LOOT_CLOSED args=[]
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] EVENT LOOT_CLOSED args=[]
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] LOCATION mapID=1525 mapName=Revendreth zone=Revendreth subzone=Pridefall Hamlet x=0.6422398686409 y=0.72787177562714 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] UNIT token=target exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] TOOLTIP line=1 text=Filcher's Prize
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] LOOT numItems=3
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] LOOT_SLOT slot=1 texture=nil name=nil quantity=nil currencyID=nil quality=nil locked=nil isQuestItem=nil questID=nil isActive=nil link=[]
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] LOOT_SLOT slot=2 texture=nil name=nil quantity=nil currencyID=nil quality=nil locked=nil isQuestItem=nil questID=nil isActive=nil link=[]
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] LOOT_SLOT slot=3 texture=nil name=nil quantity=nil currencyID=nil quality=nil locked=nil isQuestItem=nil questID=nil isActive=nil link=[]
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] LOOT event=LOOT_CLOSED args=[]
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] EVENT LOOT_CLOSED args=[]
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] LOCATION mapID=1525 mapName=Revendreth zone=Revendreth subzone=Pridefall Hamlet x=0.6422398686409 y=0.72787177562714 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] UNIT token=target exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] TOOLTIP line=1 text=Filcher's Prize
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] LOOT numItems=0
+[2026-12-28 17:21:09] (Debug) Ignoring loot toast item 179392 (not relevant)
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] EVENT CHAT_MSG_LOOT args=[You receive loot: [Concealed Sinvyr Flask]x4, Shelinka-Drak'thul, , , Shelinka-Drak'thul, , 0, 0, , 0, 76, Player-1092-06DCE464, 0, false, false, false, false, <table>]
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] LOCATION mapID=1525 mapName=Revendreth zone=Revendreth subzone=Pridefall Hamlet x=0.6422398686409 y=0.72787177562714 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] UNIT token=target exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] TOOLTIP line=1 text=Filcher's Prize
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] SPELL event=UNIT_SPELLCAST_SUCCEEDED unit=player spellID=345526 spellName=Kill Credit to Player Only iconID=136243 castGUID=Cast-3-5953-2222-13033789-345526-EF700AA2FF
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] SPELL event=UNIT_SPELLCAST_SUCCEEDED extra args=[]
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] EVENT UNIT_SPELLCAST_SUCCEEDED args=[]
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] LOCATION mapID=1525 mapName=Revendreth zone=Revendreth subzone=Pridefall Hamlet x=0.6422398686409 y=0.72787177562714 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] UNIT token=target exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] TOOLTIP line=1 text=Filcher's Prize
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] EVENT CHAT_MSG_LOOT args=[You receive loot: [Orb of Burgeoning Ambition], Shelinka-Drak'thul, , , Shelinka-Drak'thul, , 0, 0, , 0, 77, Player-1092-06DCE464, 0, false, false, false, false, <table>]
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] LOCATION mapID=1525 mapName=Revendreth zone=Revendreth subzone=Pridefall Hamlet x=0.6422398686409 y=0.72787177562714 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] UNIT token=target exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] TOOLTIP line=1 text=Filcher's Prize
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 17:21:09] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 17:21:10] (Debug) Unlocking session to continue scanning for new LOOT_READY events
+[2026-12-28 17:21:10] (InteractionDebug) [INT-D] EVENT CURSOR_CHANGED args=[]
+[2026-12-28 17:21:10] (InteractionDebug) [INT-D] LOCATION mapID=1525 mapName=Revendreth zone=Revendreth subzone=Pridefall Hamlet x=0.6422398686409 y=0.72787177562714 instance=The Shadowlands instanceType=none difficultyID=0 instanceID=2222
+[2026-12-28 17:21:10] (InteractionDebug) [INT-D] UNIT token=target exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:21:10] (InteractionDebug) [INT-D] UNIT token=mouseover exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:21:10] (InteractionDebug) [INT-D] UNIT token=softinteract exists=false name=nil guid=nil parsed=nil
+[2026-12-28 17:21:10] (InteractionDebug) [INT-D] TOOLTIP line=1 text=Filcher's Prize
+[2026-12-28 17:21:10] (InteractionDebug) [INT-D] TOOLTIP line=2 text=nil
+[2026-12-28 17:21:10] (InteractionDebug) [INT-D] TOOLTIP line=3 text=nil
+[2026-12-28 17:21:10] (InteractionDebug) [INT-D] TOOLTIP line=4 text=nil
+[2026-12-28 17:21:11] (InteractionDebug) [INT-D] SESSION_STOPPED
