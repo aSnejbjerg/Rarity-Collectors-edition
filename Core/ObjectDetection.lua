@@ -16,7 +16,11 @@ function ObjectDetection:GetObjectID(guid)
 		return
 	end
 
-	return tonumber(guid:match("^GameObject%-.+%-(%d+)%-%x+$"))
+	local unitType, _, _, _, _, objectID = strsplit("-", guid)
+	if unitType ~= "GameObject" then
+		return
+	end
+	return tonumber(objectID)
 end
 
 function ObjectDetection:GetLootObjectSources()
@@ -54,13 +58,20 @@ function ObjectDetection:GetObjectName()
 end
 
 function ObjectDetection:AddAttempt(item, sourceGUID, objectID)
-	if item.enabled == false or not R:IsAttemptAllowed(item) then
+	if item.enabled == false then
+		R:Debug("Object %d matched %s, but the item is disabled", objectID, item.name)
+		return
+	end
+	if not R:IsAttemptAllowed(item) then
+		R:Debug("Object %d matched %s, but attempts are not currently allowed", objectID, item.name)
 		return
 	end
 	if item.unique == true and (Rarity.bagitems[item.itemId] or 0) > 0 then
+		R:Debug("Object %d matched %s, but the unique item is already in the inventory", objectID, item.name)
 		return
 	end
 	if item.statisticId and type(item.statisticId) == "table" and #item.statisticId > 0 then
+		R:Debug("Object %d matched %s, but statistics are responsible for counting attempts", objectID, item.name)
 		return
 	end
 
@@ -71,6 +82,7 @@ end
 
 function ObjectDetection:ProcessSource(sourceGUID, objectID, objectName)
 	if self.processedObjects[sourceGUID] then
+		R:Debug("Ignoring duplicate GameObject source %s", sourceGUID)
 		return
 	end
 	self.processedObjects[sourceGUID] = true
@@ -90,6 +102,12 @@ function ObjectDetection:ProcessSource(sourceGUID, objectID, objectName)
 		end
 	end
 
+	local matchCount = 0
+	for _ in pairs(matchedItems) do
+		matchCount = matchCount + 1
+	end
+	R:Debug("Detected GameObject %d (%s); registered matches: %d", objectID, sourceGUID, matchCount)
+
 	for item in pairs(matchedItems) do
 		self:AddAttempt(item, sourceGUID, objectID)
 	end
@@ -97,8 +115,14 @@ end
 
 function ObjectDetection:OnLootReady()
 	local objectName = self:GetObjectName()
-	for sourceGUID, objectID in pairs(self:GetLootObjectSources()) do
+	local sources = self:GetLootObjectSources()
+	local sourceCount = 0
+	for sourceGUID, objectID in pairs(sources) do
+		sourceCount = sourceCount + 1
 		self:ProcessSource(sourceGUID, objectID, objectName)
+	end
+	if sourceCount == 0 then
+		R:Debug("LOOT_READY did not expose a readable GameObject loot source")
 	end
 end
 

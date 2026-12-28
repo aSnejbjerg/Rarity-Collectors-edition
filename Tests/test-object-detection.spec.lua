@@ -34,6 +34,10 @@ describe("ObjectDetection", function()
 			assertEquals(ObjectDetection:GetObjectID("GameObject-0-48240-2222-3950320-369329-8F8F435B30"), 369329)
 		end)
 
+		it("should extract IDs without depending on the GUID suffix format", function()
+			assertEquals(ObjectDetection:GetObjectID("GameObject-0-1-2-3-369331-UNKNOWN"), 369331)
+		end)
+
 		it("should ignore non-GameObject sources and numeric loot metadata", function()
 			assertEquals(ObjectDetection:GetObjectID("Creature-0-1-2-3-4-ABC"), nil)
 			assertEquals(ObjectDetection:GetObjectID(5), nil)
