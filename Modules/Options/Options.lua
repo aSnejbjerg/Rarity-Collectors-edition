@@ -49,6 +49,7 @@ local SPECIAL = "SPECIAL"
 local MINING = "MINING"
 local COLLECTION = "COLLECTION"
 local ENCOUNTER = "ENCOUNTER" -- TODO use constants
+local OBJECT = "OBJECT"
 
 -- Feed text
 local FEED_MINIMAL = "FEED_MINIMAL"
@@ -2108,6 +2109,7 @@ function R:CreateGroup(options, group, isUser, searchFilterKey)
 						[ARCH] = R.string_methods[ARCH],
 						[COLLECTION] = R.string_methods[COLLECTION],
 						[ENCOUNTER] = R.string_methods[ENCOUNTER],
+						[OBJECT] = R.string_methods[OBJECT],
 					},
 					get = function()
 						return item.method
@@ -2454,6 +2456,72 @@ function R:CreateGroup(options, group, isUser, searchFilterKey)
 						else
 							return true
 						end
+					end,
+					disabled = not isUser,
+				},
+				objects = {
+					type = "input",
+					order = newOrder(),
+					width = "double",
+					name = L["World Object IDs"],
+					desc = L["A comma-separated list of world object IDs that can award this item. Use WowHead or a similar service to look up the GameObject IDs."],
+					set = function(info, val)
+						if strtrim(val) == "" then
+							alert(L["You must enter at least one world object ID."])
+							return
+						end
+						local list = { strsplit(",", val) }
+						for _, value in pairs(list) do
+							if strtrim(value) == "" or tonumber(strtrim(value)) == nil then
+								alert(L["Please enter a comma-separated list of world object IDs."])
+								return
+							elseif tonumber(strtrim(value)) <= 0 then
+								alert(L["Every world object ID must be a number greater than 0."])
+								return
+							end
+						end
+						item.objects = {}
+						for _, value in pairs(list) do
+							table.insert(item.objects, tonumber(strtrim(value)))
+						end
+						self:Update("OPTIONS")
+					end,
+					get = function()
+						if type(item.objects) ~= "table" then
+							return ""
+						end
+						return table.concat(item.objects, ",")
+					end,
+					hidden = function()
+						return item.method ~= OBJECT
+					end,
+					disabled = not isUser,
+				},
+				objectNames = {
+					type = "input",
+					order = newOrder(),
+					width = "double",
+					name = L["World Object Names"],
+					desc = L["Optional comma-separated object names used only when the object's ID cannot be matched. Names must match the game client's language."],
+					set = function(info, val)
+						local names = {}
+						for _, value in pairs({ strsplit(",", val) }) do
+							value = strtrim(value)
+							if value ~= "" then
+								table.insert(names, value)
+							end
+						end
+						item.objectNames = #names > 0 and names or nil
+						self:Update("OPTIONS")
+					end,
+					get = function()
+						if type(item.objectNames) ~= "table" then
+							return ""
+						end
+						return table.concat(item.objectNames, ",")
+					end,
+					hidden = function()
+						return item.method ~= OBJECT
 					end,
 					disabled = not isUser,
 				},

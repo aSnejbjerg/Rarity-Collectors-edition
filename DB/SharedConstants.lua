@@ -256,6 +256,7 @@ C.DETECTION_METHODS = {
 	MINING = "MINING",
 	COLLECTION = "COLLECTION",
 	ENCOUNTER = "ENCOUNTER",
+	OBJECT = "OBJECT",
 	LOOT_TOAST = "LOOT_TOAST", -- Unused/NYI (but we'll get there later)
 }
 

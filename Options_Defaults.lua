@@ -17,6 +17,7 @@ R.string_types = {
 R.string_methods = {
 	[CONSTANTS.DETECTION_METHODS.NPC] = L["Drops from NPC(s)"],
 	[CONSTANTS.DETECTION_METHODS.ENCOUNTER] = L["Obtained from a raid or dungeon encounter"],
+	[CONSTANTS.DETECTION_METHODS.OBJECT] = L["Obtained by opening a world object"],
 	[CONSTANTS.DETECTION_METHODS.ZONE] = L["Drops from any mob in a zone"],
 	[CONSTANTS.DETECTION_METHODS.USE] = L["Obtained by using an item or opening a container"],
 	[CONSTANTS.DETECTION_METHODS.FISHING] = L["Obtained by fishing"],
