@@ -1,0 +1,48 @@
+
+test 1 - (looted Nest of Unusual Materials)
+IDs: ['369336']
+Slot loot: ['Relic Fragment', 'Small Gromit Bones', 'Wafting Koricone']
+Chat loot: [('Encrypted Korthian Journal', '4'), ('Relic Fragment', '6'), ('Small Gromit Bones', '5'), ('Wafting Koricone', '8')]
+Spells: [('UNIT_SPELLCAST_SUCCEEDED', '345526', 'Kill Credit to Player Only')]
+Locations: [('1961', 'Korthia', 'Korthia', '', 'The Shadowlands')]
+Ready/open: 1 1
+
+test 2 (looted Mawsworn Cache)
+IDs: ['368876']
+Slot loot: ['Crystallized Soul Dust', 'Infused Dendrite', 'Relic Fragment', 'Stygia']
+Chat loot: [('Crystallized Soul Dust', '5'), ('Infused Dendrite', '8'), ('Relic Fragment', '4')]
+Spells: [('UNIT_SPELLCAST_STOP', '3365', 'Opening'), ('UNIT_SPELLCAST_SUCCEEDED', '345526', 'Kill Credit to Player Only')]
+Locations: [('1961', 'Korthia', 'Korthia', "Scholar's Den", 'The Shadowlands')]
+Ready/open: 1 0
+
+test 3 (looted Invasive Mawshroom)
+IDs: ['369329']
+Slot loot: ['Anima-Stained Glass Shards', 'Mawshroom Stem', 'Relic Fragment']
+Chat loot: [('Anima-Stained Glass Shards', '10'), ('Mawshroom Stem', '1'), ('Relic Fragment', '6')]
+Spells: [('UNIT_SPELLCAST_START', '3365', 'Opening'), ('UNIT_SPELLCAST_STOP', '3365', 'Opening'), ('UNIT_SPELLCAST_SUCCEEDED', '3365', 'Opening'), ('UNIT_SPELLCAST_SUCCEEDED', '345526', 'Kill Credit to Player Only')]
+Locations: [('1961', 'Korthia', 'Korthia', '', 'The Shadowlands')]
+Ready/open: 1 0
+
+test 4 (looted Invasive Mawshroom (in combat))
+IDs: ['369332']
+Slot loot: ['Pungent Mawshroom Residue', 'Relic Fragment', 'Wafting Koricone']
+Chat loot: [('Pungent Mawshroom Residue', '5'), ('Relic Fragment', '12'), ('Wafting Koricone', '8')]
+Spells: [('UNIT_SPELLCAST_START', '3365', 'Opening'), ('UNIT_SPELLCAST_STOP', '3365', 'Opening'), ('UNIT_SPELLCAST_SUCCEEDED', '3365', 'Opening'), ('UNIT_SPELLCAST_SUCCEEDED', '345526', 'Kill Credit to Player Only')]
+Locations: [('1961', 'Korthia', 'Korthia', "Seeker's Quorum", 'The Shadowlands')]
+Ready/open: 1 0
+
+test 5 (looted Gilded Plum Chest)
+IDs: ['349796']
+Slot loot: ['Counterfeit Ruby Brooch', 'Tantalizingly Large Golden Plum']
+Chat loot: [('Counterfeit Ruby Brooch', '4'), ('Tantalizingly Large Golden Plum', '1')]
+Spells: [('UNIT_SPELLCAST_START', '6478', 'Opening'), ('UNIT_SPELLCAST_STOP', '6478', 'Opening'), ('UNIT_SPELLCAST_SUCCEEDED', '328891', 'A Gilded Perspective'), ('UNIT_SPELLCAST_SUCCEEDED', '345526', 'Kill Credit to Player Only'), ('UNIT_SPELLCAST_SUCCEEDED', '6478', 'Opening')]
+Locations: [('1525', 'Revendreth', 'Revendreth', 'Edge of Sin', 'The Shadowlands')]
+Ready/open: 1 0
+
+test 6 (looted Filcher's Prize)
+IDs: ['349792']
+Slot loot: ['Concealed Sinvyr Flask', 'Infused Ruby', 'Orb of Burgeoning Ambition']
+Chat loot: [('Concealed Sinvyr Flask', '4'), ('Orb of Burgeoning Ambition', '1')]
+Spells: [('UNIT_SPELLCAST_START', '6478', 'Opening'), ('UNIT_SPELLCAST_STOP', '6478', 'Opening'), ('UNIT_SPELLCAST_SUCCEEDED', '345526', 'Kill Credit to Player Only'), ('UNIT_SPELLCAST_SUCCEEDED', '6478', 'Opening')]
+Locations: [('1525', 'Revendreth', 'Revendreth', 'Pridefall Hamlet', 'The Shadowlands')]
+Ready/open: 1 0
