@@ -178,7 +178,6 @@ Core\Caching.lua
 Core\Collections.lua
 Core\Database.lua
 Core\Debugging.lua
-Core\InteractionDebug.lua
 Core\ObjectDetection.lua
 Core\Detection.lua
 Core\EventHandlers.lua
