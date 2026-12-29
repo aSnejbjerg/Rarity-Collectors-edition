@@ -43,6 +43,11 @@ function DatabaseSchema:IsValidItem(entry)
 		return false
 	end
 
+	if Item:HasObjectMethod(entry) and not Item:IsValidObjectItem(entry) then
+		Rarity:Print("Found item with object method, but neither object IDs nor names are set correctly")
+		return false
+	end
+
 	if Item:IsCovenantSpecificItem(entry) and not Item:IsValidCovenantItem(entry) then
 		Rarity:Print("Covenant settings are inconsistent")
 		return false

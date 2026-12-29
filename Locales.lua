@@ -761,6 +761,17 @@ L["Troll"] = true
 L["Vrykul"] = true
 L["Other"] = true
 L["Drops from NPC(s)"] = true
+L["Obtained by opening a world object"] = true
+L["World Object IDs"] = true
+L["World Object ID"] = true
+L["World Object Names"] = true
+L["A comma-separated list of world object IDs that can award this item. Use WowHead or a similar service to look up the GameObject IDs."] =
+	true
+L["You must enter at least one world object ID."] = true
+L["Please enter a comma-separated list of world object IDs."] = true
+L["Every world object ID must be a number greater than 0."] = true
+L["Optional comma-separated object names used only when the object's ID cannot be matched. Names must match the game client's language."] =
+	true
 L["Drops from a boss requiring a group"] = true
 L["Drops from any mob in a zone"] = true
 L["Obtained by using an item or opening a container"] = true

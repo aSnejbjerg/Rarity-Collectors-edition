@@ -1099,6 +1099,7 @@ function R:OnFishingEnded()
 end
 
 function R:OnLootFrameClosed(event)
+	Rarity.ObjectDetection:Reset()
 	Rarity.previousSpell, Rarity.currentSpell = nil, nil
 	Rarity.foundTarget = false
 	self:ScheduleTimer(function()
@@ -1526,6 +1527,8 @@ function R:OnLootReady(event, ...)
 		local subzone = GetSubZoneText()
 		local zone_t = LibStub("LibBabble-Zone-3.0"):GetReverseLookupTable()[zone]
 		local subzone_t = LibStub("LibBabble-SubZone-3.0"):GetReverseLookupTable()[subzone]
+
+		Rarity.ObjectDetection:OnLootReady()
 
 		if Rarity.isFishing and Rarity.isOpening then
 			self:Debug("Opened something")

@@ -49,6 +49,8 @@ local Item = {
 		time = false,
 		lastTime = false,
 		items = false,
+		objects = false,
+		objectNames = false,
 		excludedMaps = false,
 		npcs = false,
 		christmasOnly = false,
@@ -235,6 +237,35 @@ end
 
 function Item:HasBossMethod(entry)
 	return entry.method == CONSTANTS.DETECTION_METHODS.BOSS
+end
+
+function Item:HasObjectMethod(entry)
+	return entry.method == CONSTANTS.DETECTION_METHODS.OBJECT
+end
+
+function Item:IsValidObjectItem(entry)
+	local hasValidObjectID = false
+	if type(entry.objects) == "table" then
+		for _, objectID in pairs(entry.objects) do
+			objectID = tonumber(objectID)
+			if not objectID or objectID <= 0 then
+				return false
+			end
+			hasValidObjectID = true
+		end
+	end
+
+	local hasValidObjectName = false
+	if type(entry.objectNames) == "table" then
+		for _, objectName in pairs(entry.objectNames) do
+			if type(objectName) ~= "string" or strtrim(objectName) == "" then
+				return false
+			end
+			hasValidObjectName = true
+		end
+	end
+
+	return hasValidObjectID or hasValidObjectName
 end
 
 function Item:IsValidNPCItem(entry)

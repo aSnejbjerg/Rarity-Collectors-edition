@@ -378,6 +378,17 @@ local function showSubTooltip(cell, item)
 					tooltip2AddLine("    " .. itemLink)
 				end
 			end
+		elseif item.method == CONSTANTS.DETECTION_METHODS.OBJECT then
+			if type(item.objects) == "table" then
+				for _, objectID in pairs(item.objects) do
+					tooltip2AddLine("    " .. L["World Object ID"] .. ": " .. tostring(objectID))
+				end
+			end
+			if type(item.objectNames) == "table" then
+				for _, objectName in pairs(item.objectNames) do
+					tooltip2AddLine("    " .. objectName)
+				end
+			end
 		end
 	end
 
@@ -551,6 +562,7 @@ local function showSubTooltip(cell, item)
 		or item.method == CONSTANTS.DETECTION_METHODS.ZONE
 		or item.method == CONSTANTS.DETECTION_METHODS.FISHING
 		or item.method == CONSTANTS.DETECTION_METHODS.USE
+		or item.method == CONSTANTS.DETECTION_METHODS.OBJECT
 	then
 		tooltip2AddDoubleLine(L["Time spent farming"], FormatTime((item.time or 0) - (item.lastTime or 0) + len))
 	end
@@ -580,6 +592,7 @@ local function showSubTooltip(cell, item)
 			or item.method == CONSTANTS.DETECTION_METHODS.ZONE
 			or item.method == CONSTANTS.DETECTION_METHODS.FISHING
 			or item.method == CONSTANTS.DETECTION_METHODS.USE
+			or item.method == CONSTANTS.DETECTION_METHODS.OBJECT
 		then
 			tooltip2AddDoubleLine(L["Time spent farming"], FormatTime((item.time or 0) + len))
 		end
@@ -939,6 +952,7 @@ local function addGroup(group, requiresGroup)
 							and v.method ~= CONSTANTS.DETECTION_METHODS.ZONE
 							and v.method ~= CONSTANTS.DETECTION_METHODS.FISHING
 							and v.method ~= CONSTANTS.DETECTION_METHODS.USE
+							and v.method ~= CONSTANTS.DETECTION_METHODS.OBJECT
 						then
 							duration = ""
 						end

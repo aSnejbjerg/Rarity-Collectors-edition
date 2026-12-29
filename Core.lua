@@ -60,6 +60,7 @@ local FISHING = "FISHING"
 local ARCH = "ARCH"
 local SPECIAL = "SPECIAL"
 local COLLECTION = "COLLECTION"
+local OBJECT = "OBJECT"
 
 -- Sort modes
 local SORT_NAME = "SORT_NAME"
@@ -533,6 +534,8 @@ function R:UpdateInterestingThings()
 	table.wipe(Rarity.items)
 	table.wipe(Rarity.guids)
 	table.wipe(Rarity.npcs_to_items)
+	table.wipe(Rarity.objects_to_items)
+	table.wipe(Rarity.object_names_to_items)
 	table.wipe(Rarity.items_to_items)
 	table.wipe(Rarity.used)
 	table.wipe(Rarity.fishzones)
@@ -567,6 +570,26 @@ function R:UpdateInterestingThings()
 						for kkk, vvv in ipairs(vv.encounters) do
 							Rarity.encounters[vvv] = Rarity.encounters[vvv] or {}
 							table.insert(Rarity.encounters[vvv], vv)
+						end
+					elseif vv.method == OBJECT then
+						if type(vv.objects) == "table" then
+							for _, objectID in pairs(vv.objects) do
+								objectID = tonumber(objectID)
+								if objectID then
+									Rarity.objects_to_items[objectID] = Rarity.objects_to_items[objectID] or {}
+									table.insert(Rarity.objects_to_items[objectID], vv)
+								end
+							end
+						end
+						if type(vv.objectNames) == "table" then
+							for _, objectName in pairs(vv.objectNames) do
+								if type(objectName) == "string" and strtrim(objectName) ~= "" then
+									objectName = strlower(strtrim(objectName))
+									Rarity.object_names_to_items[objectName] = Rarity.object_names_to_items[objectName]
+										or {}
+									table.insert(Rarity.object_names_to_items[objectName], vv)
+								end
+							end
 						end
 					elseif vv.method == ZONE and vv.zones ~= nil and type(vv.zones) == "table" then
 						for kkk, vvv in pairs(vv.zones) do
